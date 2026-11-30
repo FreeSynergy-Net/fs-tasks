@@ -211,6 +211,13 @@ source = 1
 command = "card.move"
 
 [[action]]
+elem = "action:menu-task-edit"
+at = "block:board/main"
+trigger = "menu"
+source = 1
+command = "task.edit"
+
+[[action]]
 elem = "action:3"
 at = "block:board/main"
 trigger = "menu"
@@ -422,13 +429,6 @@ lang = "en"
 text = "Title"
 
 # Rows and cards: menu "Edit"/"Delete" (the delete asks first) and `activate` = edit; only commands the module `planning` declares (`task.edit`, `task.delete`).
-[[action]]
-elem = "action:menu-task-edit"
-at = "block:board/main"
-trigger = "menu"
-source = 1
-command = "task.edit"
-
 [[action]]
 elem = "action:activate-task-edit"
 at = "block:board/main"

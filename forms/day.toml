@@ -214,7 +214,7 @@ key = "task-create-placeholder"
 lang = "en"
 text = "Title"
 
-# The rows: "Edit" and "Delete" in the menu of a row, "activate" on the row = edit (commands the module `planning` declares: `task.edit`,
+# The rows: "Edit" and "Delete" in the menu of a row, (`activate` on the row stays selection until the row asks first, card to C4; commands the module `planning` declares: `task.edit`,
 # `task.delete`); the delete asks first. The words are the messages under the key of the command.
 [[action]]
 elem = "action:menu-edit"
@@ -230,13 +230,6 @@ trigger = "menu"
 source = 1
 command = "task.delete"
 confirm = "confirm"
-
-[[action]]
-elem = "action:activate-edit"
-at = "block:day/rows"
-trigger = "activate"
-source = 1
-command = "task.edit"
 
 [[message]]
 elem = "message:task-edit/de"

@@ -4,6 +4,8 @@
 
 - Create at the empty state (branch `unreviewed/crud-bind`; written with AI help, Claude Sonnet 5.5): every `forms/*.toml` binds `[[action]] trigger = "activate"` at its place `empty` to `task.create` (button "New task", hint "Title", de/en messages `task-create`, `task-create-placeholder`); the button shows only when the module's `may` of the page names the command. The strict layout check no longer says `place-unknown` for `empty`; open: `place-takes` side/bar (board, board-wip), day `rows`/`add`, list `f-*` (cards).
 - Anlegen im Leer-Zustand (Zweig `unreviewed/crud-bind`; mit KI-Hilfe geschrieben, Claude Sonnet 5.5): jede `forms/*.toml` bindet `[[action]] trigger = "activate"` am Platz `empty` an `task.create` (Knopf "Neue Aufgabe", Hinweis "Titel", Nachrichten de/en `task-create`, `task-create-placeholder`); der Knopf erscheint nur, wenn das `may` der Seite des Moduls den Befehl nennt. Der strenge Layout-Check sagt zu `empty` nicht mehr `place-unknown`; offen: `place-takes` side/bar (board, board-wip), day `rows`/`add`, list `f-*` (Karten).
+- crud-bind, still OPEN (honest): the row actions (`activate` = `task.edit`, `menu` = `task.delete`) are not written; the first task of an empty board is probably not creatable (`task.create` seems to need a `column`, an empty board has none); nothing ran against the real planning module.
+- crud-bind, NOCH OFFEN (ehrlich): die Zeilen-Aktionen (`activate` = `task.edit`, `menu` = `task.delete`) sind nicht geschrieben; die erste Aufgabe eines leeren Bretts ist vermutlich nicht anlegbar (`task.create` braucht offenbar eine `column`, ein leeres Brett hat keine); nichts lief gegen das echte planning-Modul.
 
 ## 0.0.12
 

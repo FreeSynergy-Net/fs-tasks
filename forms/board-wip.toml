@@ -153,7 +153,7 @@ block = "empty-state"
 title = "tasks-board-empty-title"
 text = "tasks-board-empty-text"
 
-# ---- actions: drop = card.move, quick-add = task.create, menu = task.delete (confirm: data is lost)
+# ---- actions: drop = card.move, quick-add = task.create, menu = task.edit (first) and task.delete (second; confirm: data is lost); activate = task.edit further below
 [[action]]
 elem = "action:1"
 at = "block:board-wip/main"
@@ -323,7 +323,7 @@ key = "task-create-placeholder"
 lang = "en"
 text = "Title"
 
-# Rows and cards: menu "Edit"/"Delete" (the delete asks first) and `activate` = edit; only commands the module `planning` declares (`task.edit`, `task.delete`).
+# Rows and cards: `activate` = edit (the menu entries Edit, then Delete, stand with the actions above; the delete asks first); only commands the module `planning` declares (`task.edit`, `task.delete`).
 [[action]]
 elem = "action:activate-task-edit"
 at = "block:board-wip/main"
@@ -354,3 +354,10 @@ elem = "message:task-delete/en"
 key = "task-delete"
 lang = "en"
 text = "Delete"
+
+# Test data for the pictures and the tests (`--sample-data`): the generator of fs-forms-testdata, the same on every run (seed), the
+# month fixed (anchor), so due dates do not move with the clock. The forms and the Task/Lane sets are the ones the blocks of this
+# description draw (nothing named here: the blocks say it).
+[sample]
+seed = 5
+anchor = { month = "2026-11", zone = "Europe/Berlin" }

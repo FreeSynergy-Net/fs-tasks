@@ -255,10 +255,17 @@ key = "task-delete"
 lang = "en"
 text = "Delete"
 
-# Rows and cards: menu "Edit"/"Delete" (the delete asks first) and `activate` = edit; only commands the module `planning` declares (`task.edit`, `task.delete`).
+# Rows and cards: `activate` = edit (the menu entries Edit, then Delete, stand with the actions above; the delete asks first); only commands the module `planning` declares (`task.edit`, `task.delete`).
 [[action]]
 elem = "action:activate-task-edit"
 at = "block:day/rows"
 trigger = "activate"
 source = 1
 command = "task.edit"
+
+# Test data for the pictures and the tests (`--sample-data`): the generator of fs-forms-testdata, the same on every run (seed), the
+# month fixed (anchor), so due dates do not move with the clock. The forms and the Task/Lane sets are the ones the blocks of this
+# description draw (nothing named here: the blocks say it).
+[sample]
+seed = 5
+anchor = { month = "2026-11", zone = "Europe/Berlin" }

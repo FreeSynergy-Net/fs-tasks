@@ -213,3 +213,51 @@ elem = "message:task-create-placeholder/en"
 key = "task-create-placeholder"
 lang = "en"
 text = "Title"
+
+# The rows: "Edit" and "Delete" in the menu of a row, "activate" on the row = edit (commands the module `planning` declares: `task.edit`,
+# `task.delete`); the delete asks first. The words are the messages under the key of the command.
+[[action]]
+elem = "action:menu-edit"
+at = "block:day/rows"
+trigger = "menu"
+source = 1
+command = "task.edit"
+
+[[action]]
+elem = "action:menu-delete"
+at = "block:day/rows"
+trigger = "menu"
+source = 1
+command = "task.delete"
+confirm = "confirm"
+
+[[action]]
+elem = "action:activate-edit"
+at = "block:day/rows"
+trigger = "activate"
+source = 1
+command = "task.edit"
+
+[[message]]
+elem = "message:task-edit/de"
+key = "task-edit"
+lang = "de"
+text = "Bearbeiten"
+
+[[message]]
+elem = "message:task-edit/en"
+key = "task-edit"
+lang = "en"
+text = "Edit"
+
+[[message]]
+elem = "message:task-delete/de"
+key = "task-delete"
+lang = "de"
+text = "Löschen"
+
+[[message]]
+elem = "message:task-delete/en"
+key = "task-delete"
+lang = "en"
+text = "Delete"

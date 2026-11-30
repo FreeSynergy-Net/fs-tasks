@@ -237,3 +237,35 @@ elem = "message:board-swimlanes-title/en"
 key = "board-swimlanes-title"
 lang = "en"
 text = "Tasks by lane"
+
+# The empty state: "New task" makes the first task (the button shows only when the module's `may` of the page names `task.create`).
+[[action]]
+elem = "action:create-first"
+at = "block:board-swimlanes/empty"
+trigger = "activate"
+source = 1
+command = "task.create"
+
+[[message]]
+elem = "message:task-create/de"
+key = "task-create"
+lang = "de"
+text = "Neue Aufgabe"
+
+[[message]]
+elem = "message:task-create/en"
+key = "task-create"
+lang = "en"
+text = "New task"
+
+[[message]]
+elem = "message:task-create-placeholder/de"
+key = "task-create-placeholder"
+lang = "de"
+text = "Titel"
+
+[[message]]
+elem = "message:task-create-placeholder/en"
+key = "task-create-placeholder"
+lang = "en"
+text = "Title"

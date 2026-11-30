@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Create at the empty state (branch `unreviewed/crud-bind`; written with AI help, Claude Sonnet 5.5): every `forms/*.toml` binds `[[action]] trigger = "activate"` at its place `empty` to `task.create` (button "New task", hint "Title", de/en messages `task-create`, `task-create-placeholder`); the button shows only when the module's `may` of the page names the command. The strict layout check no longer says `place-unknown` for `empty`; open: `place-takes` side/bar (board, board-wip), day `rows`/`add`, list `f-*` (cards).
+- Anlegen im Leer-Zustand (Zweig `unreviewed/crud-bind`; mit KI-Hilfe geschrieben, Claude Sonnet 5.5): jede `forms/*.toml` bindet `[[action]] trigger = "activate"` am Platz `empty` an `task.create` (Knopf "Neue Aufgabe", Hinweis "Titel", Nachrichten de/en `task-create`, `task-create-placeholder`); der Knopf erscheint nur, wenn das `may` der Seite des Moduls den Befehl nennt. Der strenge Layout-Check sagt zu `empty` nicht mehr `place-unknown`; offen: `place-takes` side/bar (board, board-wip), day `rows`/`add`, list `f-*` (Karten).
+
 ## 0.0.12
 
 - 0.0.12 (data package, workflow release-flow): the descriptions of main 57ce3b44 are packed: the four `forms/board*.toml` bind the gesture slots of contract 0.5.0 (`drop`, `menu`) and every `[[action]]` of `board*.toml` and `day.toml` names its place with `at` (package 0.0.11 lacks `at` and is refused by the host since fs-interfaces 2354f440: `layout-error-action-invalid cause=at-missing`). `scaffold.toml`: program 0.0.12, module `planning` 0.0.8 (planning 0.0.8 needs the module person 0.0.3 and creates the anchor person at first start). Pre-checked in a Fedora 45 container (host with local, not yet landed pins; the description laid over the installed RPMs, not the package itself): `fs-starter --check-system --program tasks` red=0 (report `.scratch/sonnet/c1-inst-10-BERICHT.md`, attempt 7). Written with the help of Claude (Anthropic).

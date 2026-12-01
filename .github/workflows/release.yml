@@ -10,7 +10,7 @@ permissions:
   packages: write
 jobs:
   release:
-    uses: FreeSynergy-Net/fs-release/.github/workflows/release.yml@54bea1a4625639b92e05c92486fb1cfb218dc5e6
+    uses: FreeSynergy-Net/fs-release/.github/workflows/release.yml@ce5c427fd61171dfc5a68d1776c5639f0caed38e
     with:
       kind: data
       name: fs-tasks

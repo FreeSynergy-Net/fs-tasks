@@ -1,22 +1,45 @@
-# Release of the data package fs-tasks on a version tag (fs-release caller, pinned): ONE noarch RPM `fs-tasks` (kind data, built from scaffold.toml).
-# No binary, no Cargo package: the program is data (forms/, styles/) plus the modules named in scaffold.toml.
+# PROBE (throw-away branch unreviewed/probe-release-path, never main, no tag, no release): the RELEASE path of fs-tasks up to and including the Linux package step.
+# Same jobs as the tag release (plan, then _release-linux.yml with the same inputs as release.yml passes), but no signing-check, no finalize, no publish: no draft, no release.
 name: release
 on:
-  push: { tags: ["v*"] }
+  push: { branches: ["unreviewed/probe-release-path"] }
 permissions:
-  contents: write
-  id-token: write
-  attestations: write
-  packages: write
+  contents: read
 jobs:
-  release:
-    uses: FreeSynergy-Net/fs-release/.github/workflows/release.yml@54bea1a4625639b92e05c92486fb1cfb218dc5e6
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      plan: ${{ steps.plan.outputs.plan }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - id: plan
+        uses: FreeSynergy-Net/fs-release/actions/plan@ce5c427fd61171dfc5a68d1776c5639f0caed38e
+        with:
+          tag: v0.0.13
+          name: fs-tasks
+          kind: data
+          binaries: ""
+          macos: "false"
+          windows-targets: ""
+  linux:
+    needs: plan
+    uses: FreeSynergy-Net/fs-release/.github/workflows/_release-linux.yml@ce5c427fd61171dfc5a68d1776c5639f0caed38e
     with:
-      kind: data
-      name: fs-tasks
-      binaries: ""
-      macos: false
-      windows-targets: ""
-    secrets:
-      GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
-      GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+      plan: ${{ needs.plan.outputs.plan }}
+      smoke: true
+      smoke-args: "--version"
+  requires:
+    needs: linux
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist-linux-x86_64
+          path: dist
+      - run: |
+          ls -l dist
+          for f in dist/*.rpm; do echo "== $f"; rpm -qpR "$f"; done | tee requires.txt
+          grep -E '^fs-starter >= 0\.0\.11' requires.txt

@@ -5,6 +5,7 @@ schema = 2
 [program]
 name = "tasks"
 version = "0.0.13"
+starter_min = "0.0.11"
 skeleton = "0.1.0"
 capability = "tasks"
 summary = { en = "Tasks, dependencies and boards", de = "Aufgaben, Abhängigkeiten und Boards" }
@@ -38,7 +39,7 @@ name = "Task"
 module = "planning"
 
 # The main view is a forms description (written by task V-F); the board columns come from a column source (basic list: RFC 8984 progress; states belong to the run, ADR 0103).
-[frontend]
+[[frontend]]
 standard = "board"
 layout = "forms/board.toml"
 covers = ["Items.list", "Items.query", "Items.create", "Items.editIf", "Items.readiness"]

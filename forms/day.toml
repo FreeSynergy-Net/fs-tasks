@@ -91,7 +91,7 @@ elem = "block:day/boards"
 at = "side"
 block = "select"
 source = 2
-set = { scope = "boards", filter = "true", suggest = "true" }
+set = { scope = "boards", filter = "true", suggest = "true", what = "board-what" }
 
 [[page.place.bind]]
 elem = "binding:day/boards/create/0"
@@ -346,3 +346,15 @@ text = "Delete board"
 [sample]
 seed = 5
 anchor = { month = "2026-11", zone = "Europe/Berlin" }
+
+[[message]]
+elem = "message:board-what/de"
+key = "board-what"
+lang = "de"
+text = "Board"
+
+[[message]]
+elem = "message:board-what/en"
+key = "board-what"
+lang = "en"
+text = "Board"

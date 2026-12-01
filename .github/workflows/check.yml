@@ -9,6 +9,6 @@ permissions:
 
 jobs:
   check:
-    uses: FreeSynergy-Net/fs-release/.github/workflows/check.yml@8033f1d1cdc4cd7da83222ea41b5a0d9ea37b6fa
+    uses: FreeSynergy-Net/fs-release/.github/workflows/check.yml@6efe9d1472e6b2b8d21fd173dfe37eea0ab6d329
     with:
       blueprint: warn

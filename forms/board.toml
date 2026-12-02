@@ -32,6 +32,14 @@ contract = "planning@>=0.1.0, <0.2.0"
 type = "Board"
 scope = "boards"
 
+# Source 3 = the lane list of the CHOSEN board (rows@1.0.0 type Lane): the host puts the IRI chosen in the select in place of `{selected-list}`; nothing is read while no board is chosen. Not bound to a block here (the starter binds it to the columns of the board).
+[[source]]
+elem = "source:3"
+n = 3
+contract = "planning@>=0.1.0, <0.2.0"
+type = "Lane"
+scope = "lanes:column:{selected-list}"
+
 # ---- menu tree (M-001, M-002/M-003 as views, M-004..M-006 see PLATZHALTER.md: the frontend switch is a host function)
 [[menu]]
 elem = "menu:0"

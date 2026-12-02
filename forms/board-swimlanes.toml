@@ -115,13 +115,13 @@ navigation = "single"
 
 # No side list in this frontend: its slots are not declared in the catalog, and an empty strip beside the lanes was shown as a second, empty column (Runde 3c). It returns with the slots.
 
-# Board choice: the select shows the chosen board and lists all boards of source 3 (typing narrows the list, a name written in is taken when it names one board; `filter`, `suggest`); the choice is the scope `boards` of the page, task.create takes the active board from it (the parameter `board` is hidden). No board yet: the select offers "New board" (trigger `create`).
+# Board choice: the select shows the chosen board and lists all boards of source 3 (a plain dropdown for now; `filter` and `suggest` come back when fs-components draws the suggestion list, card C4); the choice is the scope `boards` of the page, task.create takes the active board from it (the parameter `board` is hidden). No board yet: the select offers "New board" (trigger `create`).
 [[page.place]]
 elem = "block:board-swimlanes/boards"
 at = "side"
 block = "select"
 source = 3
-set = { scope = "boards", filter = "true", suggest = "true", what = "board-what" }
+set = { scope = "boards", what = "board-what" }
 
 [[page.place.bind]]
 elem = "binding:board-swimlanes/boards/create/0"

@@ -35,6 +35,14 @@ contract = "planning@>=0.1.0, <0.2.0"
 type = "Board"
 scope = "boards"
 
+# Source 3 = the column list of the CHOSEN board (rows@1.0.0 type Lane, scope `lanes:column:{selected-list}`): the host puts the IRI chosen in the select in place of `{selected-list}`; nothing is read while no board is chosen. Bound to the slot `columns` of the block board (`source = 3`; the catalog gives that slot `heads = rows@^1.0.0`), NOT to the slot `lanes`.
+[[source]]
+elem = "source:3"
+n = 3
+contract = "planning@>=0.1.0, <0.2.0"
+type = "Lane"
+scope = "lanes:column:{selected-list}"
+
 # ---- board menu (planning 0.1.0: board.create, board.rename, board.delete; rename and delete act on the board chosen in the select; the host asks before delete: `question` planning.ask.board-delete)
 [[menu]]
 elem = "menu:board"
@@ -117,6 +125,7 @@ elem = "binding:board/main/columns/0"
 slot = "columns"
 nth = 0
 grouping = "board"
+source = 3
 
 [[page.place.bind]]
 elem = "binding:board/main/drop/0"

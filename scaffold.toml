@@ -1,5 +1,5 @@
 # Blueprint of fs-tasks (schema 2, ADR 0099 addendum 2026-11-18). Data-only package;
-# the module is planning (fs-modules-planning, tag v0.3.1); the forms description lies in forms/.
+# the module is planning (fs-module-planning, tag v0.3.1); the forms description lies in forms/.
 schema = 2
 
 [program]
@@ -20,7 +20,7 @@ provides = [{ contract = "dependency.evaluate", version = "0.1" }, { contract = 
 [ci]
 release = "c71ee4f10ae54d50c67245da5c4a2f2e256ff5de"
 
-# Art 1: the planning module (fs-modules-planning) owns the type Task (JSCalendar Task, RFC 8984; VTODO, RFC 5545).
+# Art 1: the planning module (fs-module-planning) owns the type Task (JSCalendar Task, RFC 8984; VTODO, RFC 5545).
 [[module]]
 name = "planning"
 kind = "standard"

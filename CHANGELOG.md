@@ -7,12 +7,46 @@
 - A working version ("Arbeitsversion"). v0.0.15 is skipped: its release run 47026583270 was red, nothing was published.
 - Needs the planning module 0.3.2. Planning moves the database to schema 6 silently and one way: there is no way back.
 - Edit and delete are only in the right-click menu.
-- In "New task", Column is a free text field: only the id of a column (for example `doing`) works; its name is refused with `form-source-rejected`.
-- A task's own time zone is shown only in the time zone column of the list, not on the card, in the detail panel or in the edit dialog.
-- A date without a time cannot be entered as Due.
 - The planning module 0.3.2 does not yet check a permission rule at its contract doors: every program that runs as the same system user can read and change the tasks. See the planning release notes.
-- Written with AI help (Claude Sonnet 5.5).
-- Auf Deutsch: Arbeitsversion. v0.0.15 übersprungen (roter Lauf 47026583270). planning 0.3.2 stellt die Datenbank still und einweg auf Schema 6. Bearbeiten und Löschen nur per Rechtsklick. Bei „Neue Aufgabe“ ist die Spalte ein Freitextfeld: nur die Id einer Spalte (z. B. `doing`) geht, der Name wird mit `form-source-rejected` abgelehnt. Die eigene Zeitzone einer Aufgabe steht nur in der Zeitzonen-Spalte der Liste, nicht auf der Karte, im Detailbereich oder im Bearbeiten-Dialog. Ein Datum ohne Uhrzeit lässt sich nicht als Fälligkeit eingeben. Das planning-Modul 0.3.2 prüft an seinen Vertrags-Türen noch keine Rechte-Regel: jedes Programm desselben Systemnutzers kann die Aufgaben lesen und ändern. Mit KI-Hilfe geschrieben (Claude Sonnet 5.5).
+
+Fixed during acceptance, before this release:
+
+- Editing a task on a board with a label works.
+- The Board menu works in the list view and the swimlane view.
+- Due shows the clock time as stored and can be changed.
+
+Known limits:
+
+- "New task": Column is a text field that takes only the internal id. It refuses the visible name with a raw message. Leave it empty (the task goes into the first column), then use "Move to..." in the detail panel, which lists the column names.
+- A task with its own time zone shows the zone only in the list column, not on the card, in the side panel or in the dialog.
+- Due is shown raw (`2026-12-15T12:00:00`), a date without a time cannot be entered, and wrong input shows raw keys.
+- The choice field you can type into (combobox) is not in the program yet.
+- Checked without a real window, in English only, and not installed from the channel (the starter package came from CI, the tasks package was built locally).
+
+Written with AI help (Claude Sonnet 5.5).
+
+Auf Deutsch:
+
+- Eine Arbeitsversion. v0.0.15 ist übersprungen: ihr Release-Lauf 47026583270 war rot, veröffentlicht wurde nichts.
+- Braucht das planning-Modul 0.3.2. planning stellt die Datenbank still und einweg auf Schema 6: es gibt keinen Weg zurück.
+- Bearbeiten und Löschen gibt es nur im Rechtsklick-Menü.
+- Das planning-Modul 0.3.2 prüft an seinen Vertrags-Türen noch keine Rechte-Regel: jedes Programm desselben Systemnutzers kann die Aufgaben lesen und ändern. Siehe die Release-Hinweise von planning.
+
+Während der Abnahme behoben, vor diesem Release:
+
+- Bearbeiten einer Aufgabe auf einem Board mit Label geht.
+- Das Board-Menü geht in der Listen- und der Swimlane-Ansicht.
+- Die Fälligkeit zeigt die gespeicherte Uhrzeit und lässt sich ändern.
+
+Bekannte Grenzen:
+
+- „Neue Aufgabe“: Die Spalte ist ein Textfeld, das nur die interne Kennung annimmt. Den sichtbaren Namen lehnt es mit einer rohen Meldung ab. Das Feld leer lassen (die Aufgabe kommt in die erste Spalte), dann im Seitenfeld „Move to...“ nutzen, dort stehen die Namen der Spalten.
+- Eine Aufgabe mit eigener Zeitzone zeigt die Zone nur in der Listenspalte, nicht auf der Karte, im Seitenfeld oder im Dialog.
+- Die Fälligkeit wird roh angezeigt (`2026-12-15T12:00:00`), ein Datum ohne Uhrzeit lässt sich nicht eingeben, falsche Eingaben zeigen rohe Schlüssel.
+- Das Auswahlfeld zum Tippen (combobox) ist noch nicht im Programm.
+- Geprüft ohne echtes Fenster, nur auf Englisch und nicht aus dem Kanal installiert (das Starter-Paket kam aus der CI, das tasks-Paket wurde lokal gebaut).
+
+Mit KI-Hilfe geschrieben (Claude Sonnet 5.5).
 
 - Column list as a source (branch `unreviewed/tasks-columns-source`; descriptions only, no code; written with AI help, Claude Sonnet 5.5): `forms/board.toml`, `board-plain.toml`, `board-wip.toml` get source 3 and `board-swimlanes.toml` source 4: type `Lane`, scope `lanes:column:{selected-list}` (the columns of the CHOSEN board, planning 0.1.4; the host puts the board of the select in place of the word; nothing is read while no board is chosen). It is bound to the slot `columns` of the block `board` (`source = n` in the binding `columns`, grouping `board`), where fs-components 0.2.2 declares `heads = rows@^1.0.0`; NOT to the slot `lanes` (swimlanes keep their own lane source `lanes:assignee`). The contract stays `planning@>=0.1.0, <0.2.0`: the descriptions need nothing from planning 0.2.0. Honest state: the host (starter, `Want::scoped`) reads and draws the columns heads only when it lands; a source of a template gets no watch (card "Watch follows rescope").
 - Delta for the column source (descriptions only, no code; written with AI help, Claude Sonnet 5.5): `scaffold.toml` `starter_min` is `0.0.13` (older starters send the scope as raw text and take the column list instead of the lanes in `board-swimlanes`); the sentence "nothing is read while no board is chosen" holds only with starter >= 0.0.13 (`Want::scoped`/`reads_nothing`); the contract of all forms stays `planning@>=0.1.0, <0.2.0` (the starter compares the range with the version of the module CATALOG, not of the crate; planning 0.3.0 has catalog 0.1.1). This branch may land only when fs-starter v0.0.13 is tagged (today tags exist only up to v0.0.12).

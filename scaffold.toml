@@ -1,10 +1,10 @@
 # Blueprint of fs-tasks (schema 2, ADR 0099 addendum 2026-11-18). Data-only package;
-# the module is planning (fs-modules-planning, tag v0.1.4); the forms description lies in forms/.
+# the module is planning (fs-modules-planning, tag v0.3.1); the forms description lies in forms/.
 schema = 2
 
 [program]
 name = "tasks"
-version = "0.0.15"
+version = "0.0.16"
 starter_min = "0.0.13"
 skeleton = "0.1.0"
 capability = "tasks"
@@ -24,7 +24,7 @@ release = "c71ee4f10ae54d50c67245da5c4a2f2e256ff5de"
 [[module]]
 name = "planning"
 kind = "standard"
-version = "0.1.4"
+version = "0.3.1"
 
 # Art 3: display only, named for the frontend manifest.
 [[module]]

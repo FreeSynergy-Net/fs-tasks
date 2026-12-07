@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.0.16
+
+- A working version ("Arbeitsversion"). v0.0.15 is skipped: its release run 47026583270 was red, nothing was published.
+- Needs the planning module 0.3.1. Planning moves the database to schema 6 silently and one way: there is no way back.
+- Edit and delete are only in the right-click menu; a column is shown only as its id.
+- Auf Deutsch: Arbeitsversion. v0.0.15 übersprungen (roter Lauf 47026583270). planning 0.3.1 stellt die Datenbank still und einweg auf Schema 6. Bearbeiten und Löschen nur per Rechtsklick, Spalte nur als Id. Mit KI-Hilfe geschrieben (Claude Sonnet 5.5).
+
 - Column list as a source (branch `unreviewed/tasks-columns-source`; descriptions only, no code; written with AI help, Claude Sonnet 5.5): `forms/board.toml`, `board-plain.toml`, `board-wip.toml` get source 3 and `board-swimlanes.toml` source 4: type `Lane`, scope `lanes:column:{selected-list}` (the columns of the CHOSEN board, planning 0.1.4; the host puts the board of the select in place of the word; nothing is read while no board is chosen). It is bound to the slot `columns` of the block `board` (`source = n` in the binding `columns`, grouping `board`), where fs-components 0.2.2 declares `heads = rows@^1.0.0`; NOT to the slot `lanes` (swimlanes keep their own lane source `lanes:assignee`). The contract stays `planning@>=0.1.0, <0.2.0`: the descriptions need nothing from planning 0.2.0. Honest state: the host (starter, `Want::scoped`) reads and draws the columns heads only when it lands; a source of a template gets no watch (card "Watch follows rescope").
 - Delta for the column source (descriptions only, no code; written with AI help, Claude Sonnet 5.5): `scaffold.toml` `starter_min` is `0.0.13` (older starters send the scope as raw text and take the column list instead of the lanes in `board-swimlanes`); the sentence "nothing is read while no board is chosen" holds only with starter >= 0.0.13 (`Want::scoped`/`reads_nothing`); the contract of all forms stays `planning@>=0.1.0, <0.2.0` (the starter compares the range with the version of the module CATALOG, not of the crate; planning 0.3.0 has catalog 0.1.1). This branch may land only when fs-starter v0.0.13 is tagged (today tags exist only up to v0.0.12).
 - Board choice at start (branch `unreviewed/tasks-at-start`; descriptions only, no code; written with AI help, Claude Sonnet 5.5): the board `select` of the six frontends says `at-start = "first"`, so with two or more boards the first one is chosen when the page starts. It works only with a host built on the fs-components that knows the attribute; an older host ignores it (as before: nothing chosen).

@@ -2,7 +2,17 @@
 
 ## Unreleased
 
-- The board frontend is marked as recommended: the next package of fs-tasks recommends `fs-frontend-tasks-board`, so `dnf install fs-tasks` takes it along (it can be left out). Written with AI help (Claude Sonnet 5.5).
+## 0.0.17
+
+- Arbeitsversion. After the update close every open FreeSynergy window once; a window that was open during the update keeps refusing new cards until it is closed. Not tested: old data after an upgrade, upgrade from the channel, German.
+- Fixed: creating a card works when there are two boards (needs fs-starter 0.0.14).
+- The board frontend is marked as recommended: `dnf install fs-tasks` takes `fs-frontend-tasks-board` along; it can be left out. Written with AI help (Claude Sonnet 5.5).
+
+Auf Deutsch:
+
+- Arbeitsversion. Nach dem Update jedes offene FreeSynergy-Fenster einmal schließen; ein Fenster, das während des Updates offen war, lehnt neue Karten weiter ab, bis es geschlossen wird. Nicht getestet: alte Daten nach einem Upgrade, Upgrade aus dem Kanal, Deutsch.
+- Behoben: eine Karte anlegen geht bei zwei Boards (braucht fs-starter 0.0.14).
+- Das Board-Frontend ist als empfohlen markiert: `dnf install fs-tasks` nimmt `fs-frontend-tasks-board` mit; es kann weggelassen werden.
 
 ## 0.0.16
 

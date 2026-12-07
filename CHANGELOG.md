@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The board frontend is marked as recommended: the next package of fs-tasks recommends `fs-frontend-tasks-board`, so `dnf install fs-tasks` takes it along (it can be left out). Written with AI help (Claude Sonnet 5.5).
+
 ## 0.0.16
 
 - A working version ("Arbeitsversion"). v0.0.15 is skipped: its release run 47026583270 was red, nothing was published.

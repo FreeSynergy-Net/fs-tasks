@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Boards as tabs in the board frontend: one tab per board instead of the dropdown at the side (`position` top; `left`, `bottom` and `right` are one word in `forms/board.toml`). DO NOT release before the starter is built with a forms that runs the frame `tabs`: an older one shows "this frame cannot be drawn yet" instead of the board. While boards exist, a new board is made through the menu Board. Written with AI help (Claude Sonnet 5.5).
+
+Auf Deutsch:
+
+- Boards als Reiter im Board-Frontend statt der Auswahlliste an der Seite. NICHT vor einem Starter veröffentlichen, der den Rahmen `tabs` zeichnen kann. Ein neues Board entsteht über das Menü Board. Mit KI-Hilfe geschrieben (Claude Sonnet 5.5).
+
 ## 0.0.17
 
 - Arbeitsversion. After the update close every open FreeSynergy window once; a window that was open during the update keeps refusing new cards until it is closed. Not tested: old data after an upgrade, upgrade from the channel, German.

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- (0.0.18) The program package carries only the frontend `board`; list, day and the board variants are views or looks, not frontends, and are kept in `docs/folded-views/`. Written with the help of Claude Sonnet 5.5 (Anthropic).
+
 ## 0.0.17
 
 - Arbeitsversion. After the update close every open FreeSynergy window once; a window that was open during the update keeps refusing new cards until it is closed. Not tested: old data after an upgrade, upgrade from the channel, German.

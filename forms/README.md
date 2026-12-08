@@ -1,5 +1,7 @@
 # fs-tasks: forms descriptions of the frontends (prescribed, not yet imported)
 
+**One frontend: `board.toml`.** The other five descriptions are not frontends (another look, view or grouping of the same records, not another way of working). They are kept, not packaged, in `docs/folded-views/` (`list.toml` = views list/status and the edit page, `day.toml` = view "today", `board-swimlanes.toml` = grouping by assignee, `board-plain.toml` and `board-wip.toml` = looks of the board) until they return as views or styles of the one frontend. Where the text below names these files, it means `docs/folded-views/`.
+
 Rule (user rules, ADR 0096, entscheid 45/49): a program is a blueprint plus a forms description. The frontends of fs-tasks are
 **descriptions**, never a hand-written frontend crate: names of components, slots, fields, commands and MF2 text keys, no code,
 no expression. These files are the **import form**; the description lives as data in `forms.db` (no TOML as storage or config).

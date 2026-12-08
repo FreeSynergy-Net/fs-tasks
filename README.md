@@ -5,7 +5,7 @@ fs-tasks is a **data package**: it holds no program code. Tasks, dependencies an
 how to show them.
 
 - `scaffold.toml` – the blueprint: program `tasks`, the module `planning` (0.0.8), the display components.
-- `forms/` – the frontends as forms descriptions (board, list, day and board variants).
+- `forms/` – the one frontend as a forms description (board); former variants are kept in `docs/folded-views/`.
 - `styles/` – style data of the frontends.
 - `docs/worker-protocol.md` – the old worker protocol (kept until card M6 moves it to fs-documentation).
 

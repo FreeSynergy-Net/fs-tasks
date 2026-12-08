@@ -4,7 +4,7 @@ schema = 2
 
 [program]
 name = "tasks"
-version = "0.0.17"
+version = "0.0.18"
 starter_min = "0.0.14"
 skeleton = "0.1.0"
 capability = "tasks"

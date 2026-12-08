@@ -14,11 +14,11 @@ placeholder. "Host" = the forms host (`fs-forms-run`), not the description. Mark
 | F-017 | Problem window (server does not answer, Yes / No) | Host error with codes (`host-error-*`), blocks `confirm-dialog` or `choice-dialog` | host; no description content |
 | F-018 | Notices ("someone else changed this task", "enter a title") | Rule texts of the program and `partial-notice`, host-shown | host; each text is a program code with an MF2 key |
 | F-019 | Picture of a view (`--snapshot`) | Host function (draw to PNG) | host; picture pairs per frontend for acceptance |
-| M-004..M-006 | Menu Frontend > Classic, Board, Day list | The format has no menu kind for "switch description" | question 2 in README.md |
+| M-004..M-006 | Menu Frontend > Classic, Board, Day list | Not frontends any more: views of the one frontend `board` | `[[view]]` of `board.toml`, when the blocks can draw them (`docs/folded-views/`) |
 | M-007 | Problem window menu Yes / No / Close | Host dialog | host |
 | F-090..F-096 | Help, appearance, self-update | Help = CLI `--help`; appearance size only; self-update does not exist (V1.1) | not description content |
 | F-100..F-103 | Settings, language, accessibility | Settings live in the settings database (ADR 0100); accessibility UNPROVEN | settings declaration of the blueprint |
 | Rules F-040..F-051 | Rank, blocked, WIP, trash, claim, time, limits, secrets, series | Rules are never in a description (ADR 0096 point 1); they belong to the provider | `[[ruleset]]` of the blueprint |
 | Fields F-066..F-083 | Cost, start, alerts, estimated duration, checklist, links, colour, origin, check, run, actor | Not bound in any view of the old window (UNPROVEN or not shown) | add rows to `edit` once field blocks exist; `links` needs a scheme list per use |
-| F-024 (tick) | Day list buttons `done`, `reopen` | The contract has no such keys (`capabilities.txt`); a button must not point to a key that no service serves; taken out of `day.toml` | keys and service after a contract step |
+| F-024 (tick) | Day list buttons `done`, `reopen` | The contract has no such keys (`capabilities.txt`); a button must not point to a key that no service serves; taken out of `docs/folded-views/day.toml` | keys and service after a contract step |
 | F-028, F-029, F-032 | Board commands `claim`, `release`, `note` (menu, card menu, panel actions) | `claim`/`release` are planned in the contract (SCHREIBWEG schnitt 1.8), no service yet; `note` is a comment (`comments.capnp`), no module serves it as a form yet. A button must not point to a key that no service serves; taken out of `board.toml` | keys and service (`claim`, `release`), comments module (`note`) |

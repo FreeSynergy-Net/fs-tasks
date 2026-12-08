@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Fixed: the frame at the side of a card shows words (English and German) instead of the field names `participants`, `priority`, `state`, `assignee`, `description`. Written with AI help (Claude Sonnet 5.5).
+- Known: an empty line there says "set" and a click does nothing; a person cannot be assigned yet.
+
 ## 0.0.17
 
 - Arbeitsversion. After the update close every open FreeSynergy window once; a window that was open during the update keeps refusing new cards until it is closed. Not tested: old data after an upgrade, upgrade from the channel, German.

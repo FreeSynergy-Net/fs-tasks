@@ -466,3 +466,64 @@ elem = "message:board-what/en"
 key = "board-what"
 lang = "en"
 text = "Board"
+
+# Names of the lines in the frame at the side of a card (host: head words `channel-<name>`, `field-<name>`). Only lines the module planning gives no word for.
+[[message]]
+elem = "message:field-participants/de"
+key = "field-participants"
+lang = "de"
+text = "Beteiligte"
+
+[[message]]
+elem = "message:field-participants/en"
+key = "field-participants"
+lang = "en"
+text = "Participants"
+
+[[message]]
+elem = "message:channel-priority/de"
+key = "channel-priority"
+lang = "de"
+text = "Priorität"
+
+[[message]]
+elem = "message:channel-priority/en"
+key = "channel-priority"
+lang = "en"
+text = "Priority"
+
+[[message]]
+elem = "message:channel-state/de"
+key = "channel-state"
+lang = "de"
+text = "Status"
+
+[[message]]
+elem = "message:channel-state/en"
+key = "channel-state"
+lang = "en"
+text = "Status"
+
+[[message]]
+elem = "message:channel-assignee/de"
+key = "channel-assignee"
+lang = "de"
+text = "Zuständig"
+
+[[message]]
+elem = "message:channel-assignee/en"
+key = "channel-assignee"
+lang = "en"
+text = "Assigned to"
+
+[[message]]
+elem = "message:channel-description/de"
+key = "channel-description"
+lang = "de"
+text = "Beschreibung"
+
+[[message]]
+elem = "message:channel-description/en"
+key = "channel-description"
+lang = "en"
+text = "Description"

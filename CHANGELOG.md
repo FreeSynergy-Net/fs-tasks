@@ -5,9 +5,11 @@
 - Fixed: the frame at the side of a card shows words (English and German) instead of the field names `participants`, `priority`, `state`, `assignee`, `description`. Written with AI help (Claude Sonnet 5.5).
 - Known: an empty line there says "set" and a click does nothing; a person cannot be assigned yet.
 - Boards as tabs in the board frontend: one tab per board instead of the dropdown at the side (`position` top; `left`, `bottom` and `right` are one word in `forms/board.toml`). DO NOT release before the starter is built with a forms that runs the frame `tabs`: an older one shows "this frame cannot be drawn yet" instead of the board. While boards exist, a new board is made through the menu Board. Written with AI help (Claude Sonnet 5.5).
+- List frontend: "Edit" (`task.edit`) in the menu Task (for the chosen row), in the menu of a row and on activating a row. NOT seen in a window: the row slots of the grid are in fs-components 0.4.0, which no starter is built on yet; on an older one there is no row menu and nothing to choose. Written with AI help (Claude Sonnet 5.5).
 
 Auf Deutsch:
 
+- Listen-Frontend: „Bearbeiten“ (`task.edit`) im Menü Aufgabe (für die gewählte Zeile), im Menü einer Zeile und beim Öffnen einer Zeile. NICHT im Fenster gesehen: die Zeilen-Plätze der Tabelle gibt es erst ab fs-components 0.4.0, darauf ist noch kein Starter gebaut. Mit KI-Hilfe geschrieben (Claude Sonnet 5.5).
 - Boards als Reiter im Board-Frontend statt der Auswahlliste an der Seite. NICHT vor einem Starter veröffentlichen, der den Rahmen `tabs` zeichnen kann. Ein neues Board entsteht über das Menü Board. Mit KI-Hilfe geschrieben (Claude Sonnet 5.5).
 - Behoben: im Rahmen an der Seite einer Karte stehen Wörter statt der Feldnamen. Bekannt: eine leere Zeile dort sagt „set“ und ein Klick tut nichts; eine Person lässt sich noch nicht zuweisen. Mit KI-Hilfe geschrieben (Claude Sonnet 5.5).
 

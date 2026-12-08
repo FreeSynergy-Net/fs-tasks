@@ -30,7 +30,7 @@ contract = "planning@>=0.1.0, <0.2.0"
 type = "Board"
 scope = "boards"
 
-# ---- menus: exactly the old five entries (tests/menus.rs): Task > New; View > List, Status. No delete entry in the menu (old rule:
+# ---- menus: the old five entries (tests/menus.rs): Task > New; View > List, Status; plus Task > Edit (the chosen row). No delete entry in the menu (old rule:
 # "no menu that could do nothing"); delete stays a command of the form. Commands are contract keys (`task.create`, `task.delete`). The Frontend menu (M-004..M-006) is a host function.
 [[menu]]
 elem = "menu:0"
@@ -47,6 +47,13 @@ kind = "command"
 source = 1
 command = "task.create"
 key = "ctrl+n"
+
+[[menu.entries]]
+elem = "menu:1.1"
+kind = "command"
+source = 1
+command = "task.edit"
+on = "selected"
 
 [[menu]]
 elem = "menu:2"
@@ -387,6 +394,23 @@ source = 1
 command = "task.delete"
 confirm = "confirm"
 
+# ---- rows: "Edit" in the menu of a row and `activate` = edit, as the boards and `day.toml` bind it (`task.edit` is a record command of
+# the module `planning`). The slots `activate` and `menu` (and the row choice that unlocks Task > Edit) are in the block `grid` from
+# fs-components 0.4.0 on; a host built on an older one shows no row menu.
+[[action]]
+elem = "action:menu-task-edit"
+at = "block:list/main"
+trigger = "menu"
+source = 1
+command = "task.edit"
+
+[[action]]
+elem = "action:activate-task-edit"
+at = "block:list/main"
+trigger = "activate"
+source = 1
+command = "task.edit"
+
 # ---- views: list = one set (columns Title, Due, Priority, Status); status = the same tasks grouped by status (F-002, F-003)
 [[view]]
 elem = "view:list"
@@ -539,6 +563,18 @@ elem = "message:task-create-placeholder/en"
 key = "task-create-placeholder"
 lang = "en"
 text = "Title"
+
+[[message]]
+elem = "message:task-edit/de"
+key = "task-edit"
+lang = "de"
+text = "Bearbeiten"
+
+[[message]]
+elem = "message:task-edit/en"
+key = "task-edit"
+lang = "en"
+text = "Edit"
 
 [[message]]
 elem = "message:menu-board/de"

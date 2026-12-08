@@ -131,15 +131,23 @@ page = "board"
 frame = "workbench"
 navigation = "list-detail"
 
-# Board choice: the select shows the chosen board and lists all boards of source 2 (a plain dropdown for now; `filter` and `suggest` come back when fs-components draws the suggestion list, card C4); the choice is the scope `boards` of the page, task.create takes the active board from it (the parameter `board` is hidden). No board yet: the select offers "New board" (trigger `create`).
+# Board choice (CUT tabs frame): one tab per board of source 2; choosing a tab IS the choice of the page (scope `boards`), so
+# `selected-list`, the board menu and task.create work as before. The `select` at `names` says which records give the names; with
+# no board it is shown itself and offers "New board" (trigger `create`). `position`: top (default), bottom, left, right.
 [[page.place]]
+elem = "frame:board/tabs"
+at = "main"
+frame = "tabs"
+set = { from = "records", position = "top", look = "tabs" }
+
+[[page.place.place]]
 elem = "block:board/boards"
-at = "side"
+at = "names"
 block = "select"
 source = 2
 set = { scope = "boards", what = "board-what", at-start = "first" }
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/boards/create/0"
 slot = "create"
 nth = 0
@@ -149,84 +157,84 @@ command = "board.create"
 # Form 1.4.0 (fs-interfaces 83b96e30, module planning 908f1c1f): new channels state, assignee (repeats), time-zone. The four card-facts
 # slots are full (due, priority, participants, keywords), so on the CARD these three are `offen` (no slot, nothing faked): the card
 # does NOT show the people in charge; state, assignee and time zone appear only in the detail panel below.
-[[page.place]]
+[[page.place.place]]
 elem = "block:board/main"
-at = "main"
+at = "tab"
 block = "board"
 source = 1
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/card-facts/0"
 slot = "card-facts"
 nth = 0
 field = "due"
 role = "compact"
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/card-facts/1"
 slot = "card-facts"
 nth = 1
 field = "priority"
 role = "compact"
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/card-facts/2"
 slot = "card-facts"
 nth = 2
 field = "participants"
 role = "compact"
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/card-facts/3"
 slot = "card-facts"
 nth = 3
 field = "keywords"
 role = "compact"
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/card-lock/0"
 slot = "card-lock"
 nth = 0
 lock = true
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/menu/0"
 slot = "menu"
 nth = 0
 command = "task.delete"
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/card-title/0"
 slot = "card-title"
 nth = 0
 field = "title"
 role = "display"
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/cards/0"
 slot = "cards"
 nth = 0
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/columns/0"
 slot = "columns"
 nth = 0
 grouping = "board"
 source = 3
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/drop/0"
 slot = "drop"
 nth = 0
 command = "card.move"
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/order/0"
 slot = "order"
 nth = 0
 order = "rank"
 
-[[page.place.bind]]
+[[page.place.place.bind]]
 elem = "binding:board/main/quick-add/0"
 slot = "quick-add"
 nth = 0

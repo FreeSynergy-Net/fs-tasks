@@ -1,14 +1,14 @@
 # Placeholders: parts of the old fs-tasks that the three descriptions do not carry yet
 
 Nothing is dropped: each line keeps the id of LISTE-fs-tasks-funktionen-vorher-2026-11-18 (main 89cb7f4e) and says why it is a
-placeholder. "Host" = the forms host (`fs-forms-run`), not the description. Marked PLATZHALTER = to be filled, then removed here.
+placeholder. "Host" = the forms host (`fs-forms-run`), not the description. Marked PLACEHOLDER = to be filled, then removed here.
 
 | Id | Old part | Why not in a description | Next step |
 |---|---|---|---|
 | F-004 | Compact classic window (one view, no menu) | A size or state of the host, not a layout | host question: compact rule from window size |
 | F-012 | Start list `--list today` | Start option, not content | settings `fs.shell.*` or host option (question 4) |
 | F-013 | Trash (restore, 30 days) | Not in the old window (storage layer only, UNPROVEN) | own view when the provider exposes `restore`; nearest block `sortable-list` |
-| F-014 | Filters project, status, label | Filter tree not read by the format cut; slot kind `condition` has no catalog block | extend format and add a filter bar component (FEHLENDE-COMPONENTS.md) |
+| F-014 | Filters project, status, label | Filter tree not read by the format cut; slot kind `condition` has no catalog block | extend format and add a filter bar component (MISSING-COMPONENTS.md) |
 | F-015 | Search | No search field in the old window (UNPROVEN); block `searchbox` exists, no slot | decide with the user; then `searchbox` + view `search` |
 | F-016 | Calendar or time view | Not an old view; only iCalendar import and export | would be a view of the calendars program, not tasks |
 | F-017 | Problem window (server does not answer, Yes / No) | Host error with codes (`host-error-*`), blocks `confirm-dialog` or `choice-dialog` | host; no description content |

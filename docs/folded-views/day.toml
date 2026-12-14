@@ -2,7 +2,7 @@
 # Groups of the old list (plan_view/next.rs GROUPS): TODAY (due today or overdue, nothing blocking), READY (later or no date),
 # BLOCKED (waits for another task). They are a grouping the PROGRAM provides by name ("standing", unproven: no TypeCatalog yet);
 # the description only names it (rules are never in the description, ADR 0096 point 1). Blocks without declared slots are placed
-# without bindings; see ../FEHLENDE-COMPONENTS.md. Nothing is invented here.
+# without bindings; see ../MISSING-COMPONENTS.md. Nothing is invented here.
 schema = 3
 kind = "frontend"
 id = "day"
@@ -30,7 +30,7 @@ contract = "planning@>=0.1.0, <0.2.0"
 type = "Board"
 scope = "boards"
 
-# ---- menu: the old Day list shows only the Frontend menu (M-004..M-006), which is a host function (PLATZHALTER.md). What stays:
+# ---- menu: the old Day list shows only the Frontend menu (M-004..M-006), which is a host function (PLACEHOLDER.md). What stays:
 # the shell's standard menus. The command `task.create` (contract key) is reachable by the quick-add row and the key below.
 [[menu]]
 elem = "menu:0"

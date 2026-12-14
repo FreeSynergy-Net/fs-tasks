@@ -40,7 +40,7 @@
 # NOT bound here, and why (offen, not faked): colour of a card (`color`, 1.3.0 channel; board-card has no colour slot),
 # description (1.3.0 channel; no slot on the card, card-facts is full), column limit (`column-limit`, 1.3.0 channel; no slot on
 # block board), priority as P0-P3 label (the module gives the number; the label mapping is not in the contract),
-# search field and status filter (bar of the board has no slot). Details: ../FEHLENDE-COMPONENTS.md and the report
+# search field and status filter (bar of the board has no slot). Details: ../MISSING-COMPONENTS.md and the report
 # .scratch/woche-11-23/form/BERICHT-p8.md.
 #
 # Theme: style = "office" (the layer of ADR 0074, tokens in styles/office.tokens.json). No colour, size or font in this file.

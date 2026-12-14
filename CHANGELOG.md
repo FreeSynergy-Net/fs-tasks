@@ -6,6 +6,8 @@
 - (0.0.18) Needs fs-starter 0.0.19; not published before that starter.
 - (0.0.18) Needs the planning module 0.6.0 or newer: fs-starter 0.0.19 does not open older ones.
 - Back up the data folder before you update. The planning module moves older databases to schema 6, one way (since 0.0.16). With planning 0.6.0, changes written before it can no longer be taken back. Going back to older versions with the same data is not tested.
+- Renamed `FEHLENDE-COMPONENTS.md` to `MISSING-COMPONENTS.md` and `forms/PLATZHALTER.md` to `forms/PLACEHOLDER.md` (English file names); every live reference in `forms/README.md`, `forms/board.toml`, `forms/PLACEHOLDER.md` and `docs/folded-views/*.toml` follows. Older entries below keep the old names as history. Written with AI help (Claude Sonnet 5.5).
+- Added `CHECKLIST.md` with the open items of this repo (text objects: reader for `[[text]]` rows, shared common text set and fold tool are missing elsewhere). Every user-visible string of `forms/board.toml` and `docs/folded-views/*.toml` already has both `de` and `en` rows (checked: 6 files, 88 keys); no string was translated, so no machine translation was added. Written with AI help (Claude Sonnet 5.5).
 
 Auf Deutsch:
 

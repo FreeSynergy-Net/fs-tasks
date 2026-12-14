@@ -12,7 +12,6 @@
 
 Auf Deutsch:
 
-- (0.0.19) Version 0.0.19: pinnt fs-tool-release auf `e701f1c18eb55c68d5448cda6a2c41e3fbd703da` (release- und check-workflow), den Pin von fs-groups; sonst keine Aenderung.
 - (0.0.18) Das Programm-package bringt nur das Frontend `board` mit; Liste, Tag und die Board-Varianten sind Ansichten oder Aussehen, keine Frontends, und liegen in `docs/folded-views/`.
 - (0.0.18) Braucht fs-starter 0.0.19; wird nicht vor diesem starter veröffentlicht.
 - (0.0.18) Braucht das module planning 0.6.0 oder neuer: fs-starter 0.0.19 öffnet ältere nicht.

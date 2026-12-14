@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- (0.0.20) Version 0.0.20: the release workflow caller grants `actions: read`, which the pinned reusable release workflow needs to start (v0.0.19 died with a startup failure and has no assets); no other change.
+
 - (0.0.19) Version 0.0.19: pins fs-tool-release at `e701f1c18eb55c68d5448cda6a2c41e3fbd703da` (release and check workflows), the pin fs-groups uses; no other change.
 - (0.0.18) The program package carries only the frontend `board`; list, day and the board variants are views or looks, not frontends, and are kept in `docs/folded-views/`. Written with the help of Claude Sonnet 5.5 (Anthropic).
 - (0.0.18) Needs fs-starter 0.0.19; not published before that starter.

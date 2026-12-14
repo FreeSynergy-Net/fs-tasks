@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- (0.0.19) Version 0.0.19: pins fs-tool-release at `e701f1c18eb55c68d5448cda6a2c41e3fbd703da` (release and check workflows), the pin fs-groups uses; no other change.
 - (0.0.18) The program package carries only the frontend `board`; list, day and the board variants are views or looks, not frontends, and are kept in `docs/folded-views/`. Written with the help of Claude Sonnet 5.5 (Anthropic).
 - (0.0.18) Needs fs-starter 0.0.19; not published before that starter.
 - (0.0.18) Needs the planning module 0.6.0 or newer: fs-starter 0.0.19 does not open older ones.
@@ -11,6 +12,7 @@
 
 Auf Deutsch:
 
+- (0.0.19) Version 0.0.19: pinnt fs-tool-release auf `e701f1c18eb55c68d5448cda6a2c41e3fbd703da` (release- und check-workflow), den Pin von fs-groups; sonst keine Aenderung.
 - (0.0.18) Das Programm-package bringt nur das Frontend `board` mit; Liste, Tag und die Board-Varianten sind Ansichten oder Aussehen, keine Frontends, und liegen in `docs/folded-views/`.
 - (0.0.18) Braucht fs-starter 0.0.19; wird nicht vor diesem starter veröffentlicht.
 - (0.0.18) Braucht das module planning 0.6.0 oder neuer: fs-starter 0.0.19 öffnet ältere nicht.

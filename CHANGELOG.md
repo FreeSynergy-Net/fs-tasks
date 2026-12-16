@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- (0.0.21) Version 0.0.21: needs fs-starter 0.7.0 or newer (forms 0.10.0, components 0.8.1); the board description opens on that starter (actions with `at`), checked with `--sample-data`; no other change. Written with the help of Claude Sonnet 5.5 (Anthropic).
+
 - (0.0.20) Version 0.0.20: the release workflow caller grants `actions: read`, which the pinned reusable release workflow needs to start (v0.0.19 died with a startup failure and has no assets); no other change.
 
 - (0.0.19) Version 0.0.19: pins fs-tool-release at `e701f1c18eb55c68d5448cda6a2c41e3fbd703da` (release and check workflows), the pin fs-groups uses; no other change.

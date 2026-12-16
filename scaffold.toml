@@ -4,7 +4,7 @@ schema = 2
 
 [program]
 name = "tasks"
-version = "0.0.21"
+version = "0.0.22"
 starter_min = "0.7.0"
 skeleton = "0.1.0"
 capability = "tasks"
@@ -18,7 +18,7 @@ id = "0xc04d258971543476"
 provides = [{ contract = "dependency.evaluate", version = "0.1" }, { contract = "dependency.cycle-check", version = "0.1" }]
 
 [ci]
-release = "c71ee4f10ae54d50c67245da5c4a2f2e256ff5de"
+release = "d218552ddccb10c3c339e33181c8df379cd1fe86"
 
 # Art 1: the planning module (fs-module-planning) owns the type Task (JSCalendar Task, RFC 8984; VTODO, RFC 5545).
 [[module]]

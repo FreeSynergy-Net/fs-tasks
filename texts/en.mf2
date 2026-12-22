@@ -1,0 +1,10 @@
+# Words of the tasks program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
+# Icon names (freedesktop): list-add (New task), emblem-ok (End task), user-group (Assign task), edit-delete (Delete task). No icon files here.
+tasks-list-title = FreeSynergy Tasks
+menu-tasks = Tasks
+menu-new-task = New task
+menu-end-task = End task
+menu-assign-task = Assign task
+menu-delete-task = Delete task
+tasks-empty-title = No tasks yet
+tasks-empty-text = A task you create or receive shows up here.

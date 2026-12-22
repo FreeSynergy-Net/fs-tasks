@@ -163,3 +163,4 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. WP6 empty state: "New board" before "New task"
 - [ ] 21.12. WP6 pin lift and CI release in the same commit (scripts/set-ci-release)
 - [ ] 21.12. Wrong claim in the decision: Provides cannot come from covers, it comes from the program name · strike "from covers" in the decision text (code already right)
+- [ ] 23.12. The task list over the module task (`forms/T1-task-list.toml`, frontend `tasks-list`, written) needs: the module tag 0.1.0 (the blueprint check says `version-unknown`; release conditions: `ai_access` and the module served by the host), steps (`checklist`) and dependencies (`tree`) in the detail, the board view over the module task instead of planning (`forms/board.toml` keeps reading planning until then).

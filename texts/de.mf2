@@ -2,8 +2,6 @@
 tasks-list-title = FreeSynergy Aufgaben
 menu-tasks = Aufgaben
 menu-new-task = Neue Aufgabe
-menu-end-task = Aufgabe abschließen
-menu-assign-task = Aufgabe zuweisen
 menu-delete-task = Aufgabe löschen
 tasks-empty-title = Noch keine Aufgaben
 tasks-empty-text = Eine Aufgabe, die du anlegst oder bekommst, erscheint hier.

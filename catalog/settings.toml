@@ -1,2 +1,8 @@
 version = "0.1"
-setting = []
+
+# Which view the window opens in: the board (kanban) or the checklist. The switch in the window is always there; this only chooses the start.
+[[setting]]
+owner = "program.tasks"
+key = "program.tasks.start-view"
+schema = { type = "string", enum = ["board", "checklist"], default = "board" }
+group = "look"

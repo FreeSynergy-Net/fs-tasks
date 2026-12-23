@@ -42,6 +42,12 @@ name = "task"
 kind = "standard"
 version = "0.1.1"
 
+# The settings of the program (the start view, ...) are shown and changed by the module settings; the program starts no settings service of its own.
+[[module]]
+name = "settings"
+kind = "standard"
+version = "0.8.0"
+
 # The type Task is owned by the module task (fs-module-task, a sheet module served by the object host, tag v0.1.1); planning keeps the computations over tasks (dependencies, readiness, schedule) and the boards.
 [[type]]
 name = "Task"

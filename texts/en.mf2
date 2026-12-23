@@ -6,3 +6,7 @@ menu-new-task = New task
 menu-delete-task = Delete task
 tasks-empty-title = No tasks yet
 tasks-empty-text = A task you create or receive shows up here.
+setting-label-program-tasks-start-view = Start view
+setting-about-program-tasks-start-view = The view the window opens in. The switch in the window is always there.
+setting-choice-program-tasks-start-view-board = Board (kanban)
+setting-choice-program-tasks-start-view-checklist = Checklist

@@ -5,3 +5,7 @@ menu-new-task = Neue Aufgabe
 menu-delete-task = Aufgabe löschen
 tasks-empty-title = Noch keine Aufgaben
 tasks-empty-text = Eine Aufgabe, die du anlegst oder bekommst, erscheint hier.
+setting-label-program-tasks-start-view = Startansicht
+setting-about-program-tasks-start-view = Die Ansicht, in der das Fenster sich öffnet. Der Wechsel im Fenster ist immer da.
+setting-choice-program-tasks-start-view-board = Board (Kanban)
+setting-choice-program-tasks-start-view-checklist = Checkliste

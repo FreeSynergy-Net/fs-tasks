@@ -171,3 +171,84 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 23.12. TC-5 Markdown task-list format: owner C15, repository fs-format-markdown-tasks (card WR-7 there), pointer only
 - [ ] 23.12. TC-6 to TC-8 (sync module over storage kinds, pilot of one repo's CHECKLIST.md as a binding, central board over all repos): lead repository is the future fs-module-sync (not created); pointer here; wait for the index chain; TV-3/TV-5/TV-6/TV-9 in ideas/CUT-tasks-views-sync.md
 - [ ] 23.12. PIPE instead of a lane object (user decision Q87 yes, shape decided 23.12.; replaces all earlier texts of this card): the swimlane is NOT a lane object. A BASE PIPE object holds everything shared: limit, status, kind filter, items and the words put, take next and move. THREE KINDS extend the base and redefine NOTHING from it EXCEPT where they differ: the usual case is the order, i.e. the answer to "which is next" (queue: first in, first out; stack: last in, first out; bag: no order, next is empty and the view says so, not an error), but a kind may override any other part of the base (for example the limit rule or a word like put) if its behaviour is really different. Everything else comes from the base unchanged. A kind can be CONVERTED into another kind without moving its items, because the base data is the same. A later fourth kind, "ordered by a field" (any typed field, ascending or descending; covers priority and due date), is a new extension and needs no change to the base. Board columns ARE pipes; the swimlane is only a view layout over pipes. Replaces the Lane object of ideas/CUT-lane-object-color-2026-12-23.md (stored lane record, colour, rank, limit, cost fields, rollup, lane.delete in fs-module-planning, landed 5b663e13); the colour stays a primitive of the view layout, measures/rollup move to the pipe or the view (decide in the cut). Labels are text objects ("queue (first in, first out)", "stack (last in, first out)", "bag (no order, pick by hand)"). Each kind needs a kit row. Card only, work NOT started; next: an Opus cut (base fields, the three overrides, conversion rule, the move of the planning lane code, the sheet conversion with the board module owner C2), rows by pair 1; lead repository: the board module (fs-module-board), pointers here and in fs-module-planning
+
+## Cards from the old central list (audit 23.12.2026; triage by the owner)
+
+### Board, run, effort (5)
+- [ ] Add a Checklist view to tasks: a simple list to tick off, without a Kanban.
+- [ ] Keep task notes as an appended history instead of overwriting them.
+- [ ] Fix fs-tasks not starting in containers (`host-notice-data-no-socket`) and the silent empty `dnf repoquery` without `-y`; decide if a plain install pulls in a frontend.
+
+### Capture (08.12.)
+- [ ] Check that the generated windows.yml Windows job of fs-tasks runs and that the .gitattributes change does not harm *.png or *.asc lines.
+
+### Chain forms/scaffold (V0, 1)
+- [ ] M5: Move seven named workflows and `kaskade-glied-fertig` to `fs-starter call planning`, then deploy fs-tasks on the agent machine.
+- [ ] M7: Add `forms/next.toml` with the Today, Ready and Blocked views, based on the old next_view code; report missing attributes to the program owner.
+- [ ] Create the six drift files with `fs-blueprint new` (gitattributes, windows.yml, packaging files, check.yml), commit them, then set blueprint to block.
+
+### Checks before V1 (8b)
+- [ ] W-1: Record the flaky-test measurement (7 of 160 parallel runs retried, 0 serial) in its comment; add an end-to-end test for tasks#k killing the host.rs mutant.
+- [ ] Migrate fs-tasks forms board.toml, list.toml and day.toml from format 1 to format 3, which the new fs-forms requires.
+- [ ] Update fs-tasks forms/README.md to format 3, fix the outdated binding sentence, and shorten two overlong comment lines in list.toml and board-swimlanes.toml.
+- [ ] Fix fs-components draw_to_png: the first image of a process differs by 159 px from later ones; then remove the warm-up in fs-tasks picture.rs.
+- [ ] Fix the fs-tasks day.toml comment and README strip-names table, and show the "sample data" label in the status line, which is cut off.
+- [ ] Move fs-people-directory's pins to newer fs-types and fs-interfaces commits, then switch fs-tasks-testdata to fs-modules-person.
+
+### Components (4)
+- [ ] Build three more working board frontends beside `board`, each showing other data of the same module with its own style layer, switchable side by side.
+- [ ] Land the fs-tasks layout update for 1.3.0 (dead bindings fixed, four frontends bound to new channels); it is built but not merged.
+- [ ] Check values on write (color, priority) in the fs-tasks-core validate and check logic, as a follow-up to 1.3.0.
+- [ ] Check whether jiff or calcard-next reads the RFC 8984 durations P1W2D and P1WT1H; if not, extend fs-types Duration::parse.
+- [ ] Rename the workbench slot `panel` to `aside` and update the fs-tasks and fs-people layouts; define PANEL as the movable, detachable unit.
+- [ ] Make the fourth board path, tasks/board.rs, its own card right after the board bundle to avoid two boards.
+- [ ] Decide: the three round-3 questions in LAUF.md (due date without offset, column label, binding limits real data), yes or no.
+
+### Converting every program (blueprint and forms, no own code)
+- [ ] Ship tasks as the V1 pilot program.
+
+### Inventory: objects instead of if (02.12.)
+- [ ] Show the task's own timeZone on the card, the page field and the edit dialog, not only in the list column.
+- [ ] Make the starter/forms Column field a proper Writer::page choice so column names are no longer rejected with form-source-rejected.
+- [ ] Show Due as a formatted date, allow date-with-time input in tasks/forms, and remove the duplicated raw problem.* keys.
+- [ ] Stop the tasks page field from showing "set" for empty fields.
+- [ ] Prefill the "Rename board" field with the current board name.
+- [ ] Fix the style=office hint shown after the last board is deleted.
+- [ ] Keep one source for board.toml, since fs-tasks and fs-frontend-tasks-board hold identical copies, then add the weak dependency on the standard frontend.
+- [ ] Complete the N2 acceptance check for v0.0.16, which provides fs-frontend-tasks-board, using repoquery --whatprovides.
+- [ ] Make fs-tasks run as one process on Linux, with no child process and no second socket, through steps LS-1 to LS-8.
+- [ ] Decide: how to handle a service with its own Underway::new(), which stop does not wait for (LS-2, documented only).
+- [ ] Finish the fix so a newly created board is selected, since the host currently discards the new record ID in forms write.rs.
+
+### Later / parked (9)
+- [ ] End a worker session that has no commit or report line after a fixed time; workers then take their next task from a task list instead of chat.
+- [ ] Use `tasks` with `*=linked` on Linux, with no child and no socket, as the acceptance proof for OM-3 at stage 1.
+
+### Leftovers (11)
+- [ ] Update the scaffold.toml planning entry from 0.0.8 to v0.1.5; record that JSCalendar `keywords` stay the only list and tags only refer to it.
+- [ ] Add a minimal search to fs-tasks: planning adapter on ObjectQuery (title, description, keywords), a search command and field, and a result click opening the task.
+- [ ] Add minimal backup to fs-tasks: planning store to a storage-box subaccount, back-up-now and check-last-backup commands, and a CI restic restore test.
+- [ ] Test the fs-tasks update from fs-modules-planning n to n+1 via PackageKit in a Fedora container, with a negative probe on a manipulated repomd.xml.
+
+### Leftovers of 16.12. (wind-down)
+- [ ] TC-2: Build the tasks checklist view (TC-2) as a second page over the same rows, with tick wired to task.end once TC-1 and the tabs frame are done.
+- [ ] CS-14: Add the tasks pane and the "make a task of this message" action (CS-14), after CS-9 is done.
+
+### New programs (composed of modules)
+- [ ] Make grid and table two forms of the same module in tasks, and build the workflow view urgently so one's own work is visible.
+
+### Programs (6)
+- [ ] Decide: whether the old "no dnf source" note is outdated, since rpm/stable now serves repomd.xml; if so, close KARTE-dnf-quelle.md.
+- [ ] Add the tasks board menu (new, rename, delete), a filterable board dropdown, and an empty state for a new board before the first task.
+- [ ] Remove all hand-written code from tasks (274 files to 0) and release the result.
+
+### Rules and decisions of 27.11. (8a)
+- [ ] Make the strict check pass on main for board, board-wip, day and list: fix slots side, bar, rows, add and main, and the day place-count.
+- [ ] Acceptance: fs-tasks starts from the channel, and the click path is recorded with a date.
+
+### Scaffold and blueprint (2)
+- [ ] Unblock the fs-tasks publish: add a blocklist, bound planning's person dependency, tag starter v0.0.13 and tasks v0.0.16, and fix the signer doc and the release-signing reviewer.
+- [ ] Move the real fs-tasks and fs-people blueprints off the struct form of `provides` that makes scaffold.toml unreadable, after fix-types is merged.
+- [ ] Fix the existing blueprint findings in fs-tasks and fs-people: talk-not-found, file-unowned, code-in-program and layout-not-found for forms/list.toml.
+- [ ] Finish the tasks code removal: delete -local and -testdata once fs-people is on fs-types v0.0.4, drop -cli from the contract, and move -app into forms/*.toml.
+- [ ] Land tasks-columns (lanes to the columns slot) once the fs-settings decision is made; then set starter_min to the starter tag and review the delta.

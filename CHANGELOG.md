@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.24
+
+- (0.0.24) Version 0.0.24: working version, only lightly tested, may change (written with AI help, Claude Sonnet 5.5). The program declares its first setting `program.tasks.start-view` (the view the window opens in: `board` or `checklist`, default `board`; a stored value this version does not know falls back to `board`), so the Settings page of the window has an entry. The package now REQUIRES the module settings (`fs-module-settings >= 0.8.0`) that shows and changes it. **Honest limits:** the second view (checklist) and the always-present view switch are not built yet (they need a rule of the forms host, C14); until then the setting has no effect on the window.
+
 ## 0.0.23
 
 - (0.0.23) Version 0.0.23: working version, only lightly tested, may change (written with AI help, Claude Sonnet 5.5). New frontend `tasks-list` over the module `task` 0.1.1: your tasks as a table (title, due, progress) and one task in a detail page; the types, the commands and the words come from the module, this program holds only descriptions. The board frontend still reads the module planning. **Honest limits:** the module `task` is a data module served by the object host (needs `fs-object-host` 0.4 or newer); the window shows tasks only when the host serves the forms of the module (host 0.4.7 with interfaces 0.8.7) and the starter opens a sheet module; until then the frontend is installed but cannot show data. Not there yet: the checklist of steps, dependencies and claim (they come with the natives of the module, 0.2.0), and the board over the module `task`. The type `Task` now names the module `task`, so the names of referred tasks are asked of `task` while the cards of the board are the tasks of the module planning: the two stores are not joined yet (check before the board moves).

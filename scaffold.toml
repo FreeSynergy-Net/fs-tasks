@@ -18,7 +18,7 @@ id = "0xc04d258971543476"
 provides = [{ contract = "dependency.evaluate", version = "0.1" }, { contract = "dependency.cycle-check", version = "0.1" }]
 
 [ci]
-release = "f99a18f2cb76db63a0200550325eec78e5c50c63"
+release = "7ace83d72dd569f77f8f7bbc8b754a4fbe8265f5"
 
 # Art 1: the planning module (fs-module-planning) owns the type Task (JSCalendar Task, RFC 8984; VTODO, RFC 5545).
 [[module]]

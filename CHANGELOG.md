@@ -1,16 +1,27 @@
 # Changelog
 
-## Unreleased
+## 0.0.23
 
 - (0.0.23) Version 0.0.23: working version, only lightly tested, may change (written with AI help, Claude Sonnet 5.5). New frontend `tasks-list` over the module `task` 0.1.1: your tasks as a table (title, due, progress) and one task in a detail page; the types, the commands and the words come from the module, this program holds only descriptions. The board frontend still reads the module planning. **Honest limits:** the module `task` is a data module served by the object host (needs `fs-object-host` 0.4 or newer); the window shows tasks only when the host serves the forms of the module (host 0.4.7 with interfaces 0.8.7) and the starter opens a sheet module; until then the frontend is installed but cannot show data. Not there yet: the checklist of steps, dependencies and claim (they come with the natives of the module, 0.2.0), and the board over the module `task`. The type `Task` now names the module `task`, so the names of referred tasks are asked of `task` while the cards of the board are the tasks of the module planning: the two stores are not joined yet (check before the board moves).
 
+## 0.0.22
+
 - (0.0.22) Version 0.0.22: working version, only lightly tested, may change. Release signed with a purpose: the release workflow is pinned to `fs-tool-release` d2a5b2da, so `packages` 0.3.0 accepts the package. Pin only, no code change in this program. Checked: not run here beyond `fs-blueprint check`; the release itself is not yet run. Written with AI help (Claude Sonnet 5.5).
+
+## 0.0.21
 
 - (0.0.21) Version 0.0.21: working version, only lightly tested, may change. Needs fs-starter 0.7.0 or newer (forms 0.10.0, components 0.8.1); the board description opens on that starter (actions with `at`), checked only with `--sample-data` on the released starter 0.7.0, not against the installed planning module; no other change. Written with the help of Claude Sonnet 5.5 (Anthropic).
 
+## 0.0.20
+
 - (0.0.20) Version 0.0.20: the release workflow caller grants `actions: read`, which the pinned reusable release workflow needs to start (v0.0.19 died with a startup failure and has no assets); no other change.
 
+## 0.0.19
+
 - (0.0.19) Version 0.0.19: pins fs-tool-release at `e701f1c18eb55c68d5448cda6a2c41e3fbd703da` (release and check workflows), the pin fs-groups uses; no other change.
+
+## 0.0.18
+
 - (0.0.18) The program package carries only the frontend `board`; list, day and the board variants are views or looks, not frontends, and are kept in `docs/folded-views/`. Written with the help of Claude Sonnet 5.5 (Anthropic).
 - (0.0.18) Needs fs-starter 0.0.19; not published before that starter.
 - (0.0.18) Needs the planning module 0.6.0 or newer: fs-starter 0.0.19 does not open older ones.

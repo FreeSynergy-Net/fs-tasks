@@ -4,7 +4,7 @@ schema = 2
 
 [program]
 name = "tasks"
-version = "0.0.22"
+version = "0.0.23"
 starter_min = "0.7.0"
 skeleton = "0.1.0"
 capability = "tasks"
@@ -40,9 +40,9 @@ version = "0.0.29"
 [[module]]
 name = "task"
 kind = "standard"
-version = "0.1.0"
+version = "0.1.1"
 
-# The type Task is owned by the module task (fs-module-task, main f1215b2f, no tag yet); planning keeps the computations over tasks (dependencies, readiness, schedule) and the boards.
+# The type Task is owned by the module task (fs-module-task, a sheet module served by the object host, tag v0.1.1); planning keeps the computations over tasks (dependencies, readiness, schedule) and the boards.
 [[type]]
 name = "Task"
 module = "task"

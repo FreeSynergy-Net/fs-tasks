@@ -1,7 +1,7 @@
 # forms description of the frontend "tasks-list": your tasks as a table (title, due, progress, assignee) and ONE task in a detail page.
 # IMPORT FORM ONLY (ADR 0096 point 6), Format 4. Description only, no code. Written 23.12.2026 (AI help: Claude Sonnet 5.5), modelled on fs-draw/forms/D1-drawing.toml.
 # Commands are the words of the module task: the kind `tasks` (tasks.list, tasks.get, tasks.create, tasks.update, tasks.delete as the object host serves them; old keys task.create, task.edit, task.delete)
-# (the natives task.end, task.assign, task.set-progress come back with the module task 0.2.0 and the form that requires it). Fields are the fields of the kind Task (commands.toml of fs-module-task).
+# (the natives task.end, task.assign, task.set-progress come back with the module tasks 0.2.0 and the form that requires it). Fields are the fields of the kind Task (commands.toml of fs-module-task).
 # Words are text objects in texts/ (en, de). Icon names are in the comments of texts/en.mf2, never files.
 # NOT yet: the checklist of steps and the dependencies in the detail (blocks `checklist`, `tree`), the board view (stays in forms/board.toml over the module planning); the module is not served by the host yet.
 schema = 4

@@ -38,7 +38,7 @@ kind = "component"
 version = "0.0.29"
 
 [[module]]
-name = "task"
+name = "tasks"
 kind = "standard"
 version = "0.1.1"
 
@@ -48,10 +48,10 @@ name = "settings"
 kind = "standard"
 version = "0.8.0"
 
-# The type Task is owned by the module task (fs-module-task, a sheet module served by the object host, tag v0.1.1); planning keeps the computations over tasks (dependencies, readiness, schedule) and the boards.
+# The type Task is owned by the module tasks (fs-module-tasks, a sheet module served by the object host, tag v0.1.1); planning keeps the computations over tasks (dependencies, readiness, schedule) and the boards.
 [[type]]
 name = "Task"
-module = "task"
+module = "tasks"
 
 # The main view is a forms description (written by task V-F); the board columns come from a column source (basic list: RFC 8984 progress; states belong to the run, ADR 0103).
 [[frontend]]

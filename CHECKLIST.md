@@ -194,3 +194,6 @@ Prepared with the help of an AI assistant (Claude).
 - [x] 23.12. Fix the existing blueprint findings in fs-tasks and fs-people: talk-not-found, file-unowned, code-in-program and layout-not-found for forms/list.toml.
 - [x] 23.12. Finish the tasks code removal: delete -local and -testdata once fs-people is on fs-types v0.0.4, drop -cli from the contract, and move -app into forms/*.toml.
 - [x] 23.12. Land tasks-columns (lanes to the columns slot) once the fs-settings decision is made; then set starter_min to the starter tag and review the delta.
+- [ ] 28.12. tasks-list uses the block `list` on the side today (the compositor does not yet build the `columns`/`rows` slots of the block `table`): back to `table` (columns title, due, progress, assignee) when compose builds them.
+- [ ] 28.12. tasks-list: the place `partial` (partial-notice) and `empty` (empty-state) are noted by the compositor, not shown, until their show conditions exist (hidden data, empty list).
+- [ ] 28.12. Checklist page: `done` of an item needs a flag field (the module has `progress` as a choice); bind it when the task module has an end word; the page is reached by the view switch (tabs) that is not declared yet.

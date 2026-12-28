@@ -69,14 +69,85 @@ navigation = "list-detail"
 [[page.place]]
 elem = "block:tasks/list"
 at = "side"
-block = "table"
+block = "list"
 source = 1
 
+[[page.place.bind]]
+elem = "bind:list/1"
+slot = "label"
+nth = 0
+field = "title"
+role = "display"
+
+# The detail of the selected task: the slots title, summary and state of the block, then one `fields` item per bind below (label = the field name, value = what the field shows).
 [[page.place]]
 elem = "block:tasks/main"
 at = "main"
 block = "detail-page"
 source = 2
+
+[[page.place.bind]]
+elem = "bind:detail/1"
+slot = "title"
+nth = 0
+field = "title"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:detail/2"
+slot = "summary"
+nth = 0
+field = "description"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:detail/3"
+slot = "state"
+nth = 0
+field = "progress"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:detail/4"
+slot = "fields"
+nth = 0
+field = "priority"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:detail/5"
+slot = "fields"
+nth = 1
+field = "start"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:detail/6"
+slot = "fields"
+nth = 2
+field = "due"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:detail/7"
+slot = "fields"
+nth = 3
+field = "estimatedDuration"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:detail/8"
+slot = "fields"
+nth = 4
+field = "percent"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:detail/9"
+slot = "fields"
+nth = 5
+field = "labels"
+role = "display"
 
 [[page.place]]
 elem = "block:tasks/empty"
@@ -89,6 +160,27 @@ text = "tasks-empty-text"
 elem = "block:tasks/partial"
 at = "partial"
 block = "partial-notice"
+
+# The second look at the same tasks: a checklist. The tick is shown disabled with its reason (no end word of a task exists yet in the task module).
+[[page]]
+elem = "page:checklist"
+page = "checklist"
+frame = "app-window"
+navigation = "single"
+
+[[page.place]]
+elem = "block:checklist/list"
+at = "main"
+block = "checklist"
+source = 1
+text = "checklist-tick-reason"
+
+[[page.place.bind]]
+elem = "bind:checklist/1"
+slot = "label"
+nth = 0
+field = "title"
+role = "display"
 
 # An empty list offers its first step (the command of the module; the host asks what the command needs: a title).
 [[action]]
@@ -177,3 +269,15 @@ elem = "message:tasks-empty-text/en"
 key = "tasks-empty-text"
 lang = "en"
 text = "A task you create or receive shows up here."
+
+[[message]]
+elem = "message:checklist-tick-reason/de"
+key = "checklist-tick-reason"
+lang = "de"
+text = "Eine Aufgabe abschließen braucht das Abschlusswort des Aufgabenmoduls"
+
+[[message]]
+elem = "message:checklist-tick-reason/en"
+key = "checklist-tick-reason"
+lang = "en"
+text = "Ending a task needs the task module's end word"

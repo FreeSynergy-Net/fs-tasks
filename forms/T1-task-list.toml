@@ -69,14 +69,35 @@ navigation = "list-detail"
 [[page.place]]
 elem = "block:tasks/list"
 at = "side"
-block = "list"
+block = "table"
 source = 1
 
 [[page.place.bind]]
 elem = "bind:list/1"
-slot = "label"
+slot = "cells"
 nth = 0
 field = "title"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:list/2"
+slot = "cells"
+nth = 1
+field = "priority"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:list/3"
+slot = "cells"
+nth = 2
+field = "due"
+role = "display"
+
+[[page.place.bind]]
+elem = "bind:list/4"
+slot = "cells"
+nth = 3
+field = "progress"
 role = "display"
 
 # The detail of the selected task: the slots title, summary and state of the block, then one `fields` item per bind below (label = the field name, value = what the field shows).

@@ -1,6 +1,6 @@
 # fs-tasks: forms descriptions of the frontends (prescribed, not yet imported)
 
-**One frontend: `board.toml`.** The other five descriptions are not frontends (another look, view or grouping of the same records, not another way of working). They are kept, not packaged, in `docs/folded-views/` (`list.toml` = views list/status and the edit page, `day.toml` = view "today", `board-swimlanes.toml` = grouping by assignee, `board-plain.toml` and `board-wip.toml` = looks of the board) until they return as views or styles of the one frontend. Where the text below names these files, it means `docs/folded-views/`.
+**One frontend: `board.toml`.** The other five descriptions are not frontends (another look, view or grouping of the same records, not another way of working). They are gone from the tree (git history keeps them) (`list.toml` = views list/status and the edit page, `day.toml` = view "today", `board-swimlanes.toml` = grouping by assignee, `board-plain.toml` and `board-wip.toml` = looks of the board) until they return as views or styles of the one frontend. Where the text below names these files, it means git history.
 
 Rule (user rules, ADR 0096, entscheid 45/49): a program is a blueprint plus a forms description. The frontends of fs-tasks are
 **descriptions**, never a hand-written frontend crate: names of components, slots, fields, commands and MF2 text keys, no code,
@@ -12,7 +12,7 @@ This directory prescribes them from the views of the former program; its code is
 | `board.toml` | `board` (start frontend) | `board` (side list, board, notice, empty; the side panel is part of the board) |
 | `T1-task-list.toml` | `tasks-list` | the table of the tasks and one task in a detail page (words of the module `task`) |
 
-The three older descriptions (`list.toml`, `day.toml`, `board-*.toml`) are kept, not packaged, in `docs/folded-views/`; the tables below that name them describe the old state.
+The three older descriptions (`list.toml`, `day.toml`, `board-*.toml`) are gone (git history keeps them); the tables below that name them describe the old state.
 
 Format: `board.toml` is Layout format 3 (`schema = 3`), `T1-task-list.toml` is format 4 (`schema = 4`); the format 3 file waits for its move (see CHECKLIST) -- layout format of `fs-forms-exchange` (a tree of places `[[page.place]]`, every element carries its `elem` id; older formats are refused with `format-old`, not converted). Keys, words and rules are those of the reader in fs-forms (main 779c9518: `fs-forms-exchange` `read_layout`, `fs-forms-layout` `check`), range spelling `name@>=a.b.c, <d.e.f`. Components: block contract 0.4 of fs-components
 (`contract/blocks/*.toml`).

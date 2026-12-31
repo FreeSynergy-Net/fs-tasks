@@ -5,7 +5,7 @@ fs-tasks is a **data package**: it holds no program code. Tasks, dependencies an
 how to show them.
 
 - `program.toml` – the program file (fsp/1): program `tasks`, the modules it needs (planning, task, settings) and its two frontends.
-- `forms/` – the one frontend as a forms description (board); the former variants are views of it (git history keeps the old files).
+- `forms/` – the two frontends as forms descriptions: the board (the start) and the tasks list (a table over the module task); the former variants are views of the board (git history keeps the old files).
 - `styles/` – style data of the frontends.
 - `docs/worker-protocol.md` – the old worker protocol (kept until card M6 moves it to fs-documentation).
 

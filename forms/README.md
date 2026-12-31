@@ -1,6 +1,6 @@
 # fs-tasks: forms descriptions of the frontends (prescribed, not yet imported)
 
-**One frontend: `board.toml`.** The other five descriptions are not frontends (another look, view or grouping of the same records, not another way of working). They are gone from the tree (git history keeps them) (`list.toml` = views list/status and the edit page, `day.toml` = view "today", `board-swimlanes.toml` = grouping by assignee, `board-plain.toml` and `board-wip.toml` = looks of the board) until they return as views or styles of the one frontend. Where the text below names these files, it means git history.
+**Two frontends: `board.toml` (the start) and `T1-task-list.toml` (the tasks as a table).** The other five descriptions are not frontends (another look, view or grouping of the same records, not another way of working). They are gone from the tree (git history keeps them) (`list.toml` = views list/status and the edit page, `day.toml` = view "today", `board-swimlanes.toml` = grouping by assignee, `board-plain.toml` and `board-wip.toml` = looks of the board) until they return as views or styles of the one frontend. Where the text below names these files, it means git history.
 
 Rule (user rules, ADR 0096, entscheid 45/49): a program is a blueprint plus a forms description. The frontends of fs-tasks are
 **descriptions**, never a hand-written frontend crate: names of components, slots, fields, commands and MF2 text keys, no code,
@@ -16,7 +16,7 @@ The three older descriptions (`list.toml`, `day.toml`, `board-*.toml`) are gone 
 
 Format: `board.toml` is Layout format 3 (`schema = 3`), `T1-task-list.toml` is format 4 (`schema = 4`); the format 3 file waits for its move (see CHECKLIST) -- layout format of `fs-forms-exchange` (a tree of places `[[page.place]]`, every element carries its `elem` id; older formats are refused with `format-old`, not converted). Keys, words and rules are those of the reader in fs-forms (main 779c9518: `fs-forms-exchange` `read_layout`, `fs-forms-layout` `check`), range spelling `name@>=a.b.c, <d.e.f`. Components: block contract 0.4 of fs-components
 (`contract/blocks/*.toml`).
-Location (decided by the strategy): `forms/` in the repo root next to `program.toml`; the program IS the description.
+Location: `forms/` in the repo root next to `program.toml`; the program IS the description.
 
 ## Coverage of the old list (LISTE-fs-tasks-funktionen-vorher-2026-11-18, 19 views)
 

@@ -91,7 +91,6 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Rank for fracindex: no_std check and switch to fs-rank · The no_std build of fracindex is not checked; rank in fs-tasks-testdata (tasks_v1/rank.rs, without jitter) to switch to fs-rank
 - [ ] 21.12. Reader of checklist files as first consumer · The wiki's generated repo pages reading open items from origin become the first consumer of the binding, not a second parser
 - [ ] 21.12. Release fs-tasks fast but properly, through fs-forms and fs-scaffold · All paths of the release go through the forms and scaffold layers (18.11 release instruction)
-- [ ] 21.12. Remove the duplicated task logic from fs-tasks and the planning module · The task core exists in fs-tasks and in fs-modules-planning; one copy must remain, the other uses it
 - [ ] 21.12. Remove the _by field from items.rs:108 · Card for the owner of planning, from the help portal work (H1)
 - [ ] 21.12. Rename board dialog does not prefill the name · The rename dialog's name field is empty
 - [ ] 21.12. Repeat tasks from completion, with checklists · Recurring tasks repeat from the day they were completed; checklists are supported

@@ -19,10 +19,9 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Assignment share and units for planning · share applies to both slots, units applies to time only, calendar duration computed never stored
 - [ ] 21.12. Backup in the tasks program (smallest step) · planning store goes to the Storage Box sub-account; commands "save now" and "check last backup" in the host; questions as question@1.0.0; CI runs a real check and restore plus a mutation test; screenshot needed
 - [ ] 21.12. Blocked-by text as arrows and a blocked column · Waits-on text in a task becomes an arrow and a blocked column
-- [ ] 21.12. Blocker: the fs-tasks gate lock is red on main (known since 23.11): seven crates use the old organisation URL and tags (fs-objects and fs-interfaces each with two sources); no single repin; fs-modules-planning takes over the core; no tag or release of fs-tasks from these crates until they are gone
 - [ ] 21.12. Board axes and sample data on main, swimlanes still open · Board axes and --sample are on main (review yes, 07.12.); open: drawing swimlanes needs fs-forms and the starter (started)
 - [ ] 21.12. Board filtering: a card shows on every board · with two boards, a new card appears on both because the board label is optional; the create dialog and planning 0.2.1 keyword are pending
-- [ ] 21.12. Board form file is format 1 and the new forms crate rejects it · The board, list and day forms in the tasks repo must be moved to format 3; the workaround run is unchecked; the run-3 build shows an empty left sidebar, an orange "parts are locked" strip and the planning heartbeat reporting an old version
+- [ ] 01.01. `forms/board.toml` is format 3 (`schema = 3`); the newer description `forms/T1-task-list.toml` is format 4: move the board description to format 4 (the elements, as `forms/T1-task-list.toml` and the calendars description write them) and prove with the reader of fs-forms-exchange that it is accepted; the run-3 build showed an empty left sidebar, an orange "parts are locked" strip and the planning heartbeat reporting an old version (check again with the floors of this branch)
 - [ ] 21.12. Board is only a view; properties stay with the object · Board columns can come from a workflow or a plain list; properties (priority, responsible) belong to the object; the workflow owns only transition rules
 - [ ] 21.12. Board rename and delete in list and swimlane views · a question to answer before the tag: are board rename and delete blocked in the list and swimlane views (decision needed)
 - [ ] 21.12. Board selection order · The first board selected is the first in name order, not the first or last created; a rule must be decided (decision needed)
@@ -37,7 +36,6 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Claim and release commands for tasks · task.claim and task.release as commands; by taken from the person of the connection; bot or AI gets forbidden (help portal H1, must-rule 4); offline reservation as Offer; first claim is a receipt, second is a conflict
 - [ ] 21.12. Classic board view: no dragging, grid block not built, shows "no tasks" although six records exist · The classic view is dishonest about its content; the grid block must be built and records shown
 - [ ] 21.12. Clicks that do not work in the tasks window: no add column, no swimlanes or list view, Ctrl+N does nothing, no settings, "+ Add card" field has no focus, New task refuses typed visible column name, "Move to..." untested
-- [ ] 21.12. Clippy warnings in tasks app · Three places: plan_view/cards.rs:88, source/rows.rs:25, source/sheet.rs:32 (map_unwrap_or)
 - [ ] 21.12. Column field is free text, no choice list · the column is typed as an id that nothing shows (todo, doing, done, closed); "After card" and "Before card" are free text too; the choice list needs Writer::page
 - [ ] 21.12. Column typed by its shown name is rejected · typing "In progress" instead of the id gives form-source-rejected
 - [ ] 21.12. Columns source: scaffold planning pin not updated · the scaffold still pins planning 0.1.4 and does not match the new range
@@ -45,7 +43,6 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Combobox suggest variant untested · The grey suggestion variant of the wrapper was not tested
 - [ ] 21.12. Combobox wrapper missing in the product · All task descriptions use a plain select; typing does nothing; the wrapper works only in a changed probe description
 - [ ] 21.12. Completion name may already exist · Check the interface crate before naming a task type Completion
-- [ ] 21.12. Day form comment and README table are wrong · The day form comment says a task row gets fields from forms, which is false; the README table is stale; board and list pictures show example people from a fixed sample source; the test provider name must be the sample provider constant
 - [ ] 21.12. Detail area shows "set" for empty fields and other tasks issues · Detail area shows "set" for empty fields; renaming a board pre-fills nothing; a note "style=office" stays after deleting the last board
 - [ ] 21.12. Detail panel shows "set" for empty fields · Participants, priority, assignee, description and due show as set when they are empty
 - [ ] 21.12. Due shows raw values and raw problem keys · Due is shown raw on cards and panel; a wrong time gives the raw key problem.not-a-number and a date without time gives problem.incomplete; a date-only due cannot be entered
@@ -53,11 +50,8 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Effective cost calculator per cost object · a pure calculator computes planned values per slot and duration from work and units, used by bars and load view
 - [ ] 21.12. Empty board placement descriptions fail the strict check · Descriptions place-unknown for empty, partial, rows and add, and place-takes side and bar fail the strict check today; separate card
 - [ ] 21.12. Empty-state new-task button only with the real planning module · the sample data has no page permission, so the button shows only with real planning
-- [ ] 21.12. Fewer random test runs in fs-tasks · Three random tests run 400 times by default; same reduction as in the planning brute-force fix
 - [ ] 21.12. First BPMN import test on our workflow files · Use our own release workflow YAML files as the first BPMN import test
-- [ ] 21.12. Flaky test and missing end-to-end test in tasks · The cause of a rare flaky test (a copy of the lock file descriptor on fork and exec; 7 of 160 parallel runs retried once, 0 of 250 serial) must be written into the test comment; an end-to-end test from task to introduce is missing (a mutant in the host survives) and goes to stage 4
 - [ ] 21.12. Follow-up 1.3.0 tasks layouts · Re-link the tasks layouts to the new channels (dead bindings for progress, grouping and priority, plus the readme), and bind four frontends to the new channels; built on branches but not landed; the column limit without slot goes to a later card; the classic frontend binds six fields the service does not know, so a list goes to the attachment package. (started)
-- [ ] 21.12. Forms README is stale after the bundle · Two lines in the forms README still say format 3 and an old binding rule; two very long comment lines in the form files
 - [ ] 21.12. Fourth column "Closed" cut off at 1300 px · a horizontal scroll bar hides it
 - [ ] 21.12. Frontend package not pulled by dnf · Installing fs-tasks from the channel does not pull the board frontend package; it must be installed by a separate command
 - [ ] 21.12. fs-tasks 0.0.12 .desktop Exec line used fs-starter tasks (fixed in 0.0.14 and 0.0.16); user's machine not checked, which package version he has (decision needed)
@@ -96,7 +90,6 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] 21.12. Quick-entry binding in the form: task.create and task.delete are already supplied by planning · Binding of the quick entry in the form still to be built
 - [ ] 21.12. Rank for fracindex: no_std check and switch to fs-rank · The no_std build of fracindex is not checked; rank in fs-tasks-testdata (tasks_v1/rank.rs, without jitter) to switch to fs-rank
 - [ ] 21.12. Reader of checklist files as first consumer · The wiki's generated repo pages reading open items from origin become the first consumer of the binding, not a second parser
-- [ ] 21.12. README names planning 0.0.8 · The README still names the planning module version 0.0.8
 - [ ] 21.12. Release fs-tasks fast but properly, through fs-forms and fs-scaffold · All paths of the release go through the forms and scaffold layers (18.11 release instruction)
 - [ ] 21.12. Remove the duplicated task logic from fs-tasks and the planning module · The task core exists in fs-tasks and in fs-modules-planning; one copy must remain, the other uses it
 - [ ] 21.12. Remove the _by field from items.rs:108 · Card for the owner of planning, from the help portal work (H1)

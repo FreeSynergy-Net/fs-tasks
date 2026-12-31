@@ -7,13 +7,14 @@ Rule (user rules, ADR 0096, entscheid 45/49): a program is a blueprint plus a fo
 no expression. These files are the **import form**; the description lives as data in `forms.db` (no TOML as storage or config).
 This directory prescribes them from the views of the former program; its code is gone (archive tag `archive/pre-data-only`, commit `2f24768f967a5c42541aba8b9fd233772e2d3e1c`), only these descriptions remain.
 
-| File | Frontend id | Old frontend | Pages |
-|---|---|---|---|
-| `board.toml` | `board` (start frontend) | Board | `board` (side list, board, notice, empty; the side panel is part of the board) |
-| `list.toml` | `classic` | Classic | `list` (list and status view), `edit` (task form, 13 rows) |
-| `day.toml` | `day` | Day list | `day` (side list, rows, quick add) |
+| File | Frontend id | Pages |
+|---|---|---|
+| `board.toml` | `board` (start frontend) | `board` (side list, board, notice, empty; the side panel is part of the board) |
+| `T1-task-list.toml` | `tasks-list` | the table of the tasks and one task in a detail page (words of the module `task`) |
 
-Format: Layout format 3 (`schema = 3`) of `fs-forms-exchange` (a tree of places `[[page.place]]`, every element carries its `elem` id; older formats are refused with `format-old`, not converted). Keys, words and rules are those of the reader in fs-forms (main 779c9518: `fs-forms-exchange` `read_layout`, `fs-forms-layout` `check`), range spelling `name@>=a.b.c, <d.e.f`. Components: block contract 0.4 of fs-components
+The three older descriptions (`list.toml`, `day.toml`, `board-*.toml`) are kept, not packaged, in `docs/folded-views/`; the tables below that name them describe the old state.
+
+Format: `board.toml` is Layout format 3 (`schema = 3`), `T1-task-list.toml` is format 4 (`schema = 4`); the format 3 file waits for its move (see CHECKLIST) -- layout format of `fs-forms-exchange` (a tree of places `[[page.place]]`, every element carries its `elem` id; older formats are refused with `format-old`, not converted). Keys, words and rules are those of the reader in fs-forms (main 779c9518: `fs-forms-exchange` `read_layout`, `fs-forms-layout` `check`), range spelling `name@>=a.b.c, <d.e.f`. Components: block contract 0.4 of fs-components
 (`contract/blocks/*.toml`).
 Location (decided by the strategy): `forms/` in the repo root next to `scaffold.toml`; the program IS the description.
 

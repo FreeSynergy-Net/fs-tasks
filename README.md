@@ -1,10 +1,10 @@
 # FreeSynergy Tasks – data package
 
 fs-tasks is a **data package**: it holds no program code. Tasks, dependencies and boards are served by the module
-`planning` (repo `fs-modules-planning`, owner of the JSCalendar `Task`, RFC 8984); the program is the description of
+`planning` (repo `fs-module-planning`; the type `Task`, JSCalendar RFC 8984, is owned by the module `task`, repo `fs-module-task`); the program is the description of
 how to show them.
 
-- `scaffold.toml` – the blueprint: program `tasks`, the module `planning` (0.0.8), the display components.
+- `scaffold.toml` – the blueprint: program `tasks`, the modules and their floors (planning, task, settings), the display components.
 - `forms/` – the one frontend as a forms description (board); former variants are kept in `docs/folded-views/`.
 - `styles/` – style data of the frontends.
 - `docs/worker-protocol.md` – the old worker protocol (kept until card M6 moves it to fs-documentation).

@@ -24,7 +24,7 @@ release = "7ace83d72dd569f77f8f7bbc8b754a4fbe8265f5"
 [[module]]
 name = "planning"
 kind = "standard"
-version = "0.6.0"
+version = "0.7.3"
 
 # Art 3: display only, named for the frontend manifest.
 [[module]]
@@ -46,7 +46,7 @@ version = "0.1.1"
 [[module]]
 name = "settings"
 kind = "standard"
-version = "0.8.0"
+version = "0.13.0"
 
 # The type Task is owned by the module task (fs-module-task, a sheet module served by the object host, tag v0.1.1); planning keeps the computations over tasks (dependencies, readiness, schedule) and the boards.
 [[type]]

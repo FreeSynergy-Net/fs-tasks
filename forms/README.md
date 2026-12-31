@@ -16,7 +16,7 @@ The three older descriptions (`list.toml`, `day.toml`, `board-*.toml`) are gone 
 
 Format: `board.toml` is Layout format 3 (`schema = 3`), `T1-task-list.toml` is format 4 (`schema = 4`); the format 3 file waits for its move (see CHECKLIST) -- layout format of `fs-forms-exchange` (a tree of places `[[page.place]]`, every element carries its `elem` id; older formats are refused with `format-old`, not converted). Keys, words and rules are those of the reader in fs-forms (main 779c9518: `fs-forms-exchange` `read_layout`, `fs-forms-layout` `check`), range spelling `name@>=a.b.c, <d.e.f`. Components: block contract 0.4 of fs-components
 (`contract/blocks/*.toml`).
-Location (decided by the strategy): `forms/` in the repo root next to `scaffold.toml`; the program IS the description.
+Location (decided by the strategy): `forms/` in the repo root next to `program.toml`; the program IS the description.
 
 ## Coverage of the old list (LISTE-fs-tasks-funktionen-vorher-2026-11-18, 19 views)
 
@@ -77,7 +77,7 @@ the unbelegt old behaviour of Classic (external crate). Hash `forms_bind_v1` was
 
 ## Open questions
 
-1. (answered: `forms/`, next to `scaffold.toml`.)
+1. (answered: `forms/`, next to `program.toml`.)
 2. Frontend switch (Classic, Board, Day list) as a menu: host function or a menu kind in the format? Workflow targets: id format?
 3. Filters (labels, project, status): the filter tree is not read in the format cut (`filter` is `key-unknown` today); extend the format?
 4. Start list `--list` and `--plan`: host options or settings (`fs.shell.frontend`)?

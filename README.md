@@ -4,7 +4,7 @@ fs-tasks is a **data package**: it holds no program code. Tasks, dependencies an
 `planning` (repo `fs-module-planning`; the type `Task`, JSCalendar RFC 8984, is owned by the module `task`, repo `fs-module-task`); the program is the description of
 how to show them.
 
-- `scaffold.toml` – the blueprint: program `tasks`, the modules and their floors (planning, task, settings), the display components.
+- `program.toml` – the program file (fsp/1): program `tasks`, the modules it needs (planning, task, settings) and its two frontends.
 - `forms/` – the one frontend as a forms description (board); the former variants are views of it (git history keeps the old files).
 - `styles/` – style data of the frontends.
 - `docs/worker-protocol.md` – the old worker protocol (kept until card M6 moves it to fs-documentation).

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- fsf/1 conversion (written with AI help, Claude Sonnet 5.5): the program is read from the hand-written `program.toml` (fsp/1); `scaffold.toml`, `packaging/layout`, `windows.yml` and `release.yml` (all built from the removed scaffold) are gone; `check.yml` runs the docs-only gates; the two frontend files carry the fsf/1 header.
+
 ## 0.0.24
 
 - (0.0.24) Version 0.0.24: working version, only lightly tested, may change (written with AI help, Claude Sonnet 5.5). The program declares its first setting `program.tasks.start-view` (the view the window opens in: `board` or `checklist`, default `board`; a stored value this version does not know falls back to `board`), so the Settings page of the window has an entry. The package now REQUIRES the module settings (`fs-module-settings >= 0.8.0`) that shows and changes it. **Honest limits:** the second view (checklist) and the always-present view switch are not built yet (they need a rule of the forms host, C14); until then the setting has no effect on the window.
